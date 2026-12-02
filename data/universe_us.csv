@@ -122,6 +122,7 @@ AGCC,Agencia Comercial Spirits Ltd,stock
 AGEM,abrdn Emerging Markets Dividend Active ETF,etf
 AGEN,Agenus Inc.,stock
 AGGA,EA Astoria Beacon Dynamic Core US Fixed Income ETF,etf
+AGII,REX AI Growth & Income ETF,etf
 AGIO,"Agios Pharmaceuticals, Inc.",stock
 AGIX,KraneShares Public-Private AI & Technology ETF,etf
 AGLT,"Agility Robotics, Inc.",stock
@@ -133,6 +134,7 @@ AGNG,Global X Aging Population ETF,etf
 AGNT,"AGNT, Inc.",stock
 AGPU,Axe Compute Inc.,stock
 AGRZ,Agroz Inc.,stock
+AGXI,"Ace Green Holdings, Inc.",stock
 AGYS,"Agilysys, Inc.",stock
 AGZD,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,etf
 AHCO,AdaptHealth Corp.,stock
@@ -869,6 +871,7 @@ CGC,Canopy Growth Corporation,stock
 CGCF,Cartesian Growth Corporation IV,stock
 CGEM,"Cullinan Therapeutics, Inc.",stock
 CGEN,Compugen Ltd.,stock
+CGII,REX Crypto Growth & Income ETF,etf
 CGNT,Cognyte Software Ltd.,stock
 CGNX,Cognex Corporation,stock
 CGO,Calamos Global Total Return Fund,stock
@@ -1043,7 +1046,6 @@ CRMD,CorMedix Inc.,stock
 CRMG,Leverage Shares 2X Long CRM Daily ETF,etf
 CRML,Critical Metals Corp.,stock
 CRMN,Skyline Builders Group Holding Limited,stock
-CRMT,"America's Car-Mart, Inc.",stock
 CRNC,Cerence Inc.,stock
 CRNT,Ceragon Networks Ltd.,stock
 CROB,Defiance China Robotics ETF,etf
@@ -1233,7 +1235,6 @@ DRVN,Driven Brands Holdings Inc.,stock
 DSAC,Daedalus Special Acquisition Corp.,stock
 DSC,DSC Holdings Ltd.,stock
 DSGN,"Design Therapeutics, Inc.",stock
-DSGR,"Distribution Solutions Group, Inc.",stock
 DSGX,The Descartes Systems Group Inc.,stock
 DSP,Viant Technology Inc.,stock
 DSWL,"Deswell Industries, Inc.",stock
@@ -1545,6 +1546,7 @@ FIEE,"FiEE, Inc",stock
 FIGG,Leverage Shares 2x Long FIG Daily ETF,etf
 FIGR,"Figure Technology Solutions, Inc.",stock
 FIGX,FIGX Capital Acquisition Corp.,stock
+FII,REX FANG & Innovation Growth & Income ETF,etf
 FIMU,Fidelity Intermediate Municipal Income ETF,etf
 FINW,FinWise Bancorp,stock
 FINX,Global X FinTech ETF,etf
@@ -2852,6 +2854,7 @@ NCT,Intercont (Cayman) Limited,stock
 NCTY,The9 Limited,stock
 NDAA,Ned Davis Research 360 Dynamic Allocation ETF,etf
 NDAQ,"Nasdaq, Inc.",stock
+NDII,REX Nasdaq-100 Growth & Income ETF,etf
 NDLS,Noodles & Company,stock
 NDRA,ENDRA Life Sciences Inc.,stock
 NDSN,Nordson Corporation,stock
@@ -2898,6 +2901,7 @@ NKLR,Terra Innovatum Global N.V.,stock
 NKSH,"National Bankshares, Inc.",stock
 NKTR,Nektar Therapeutics,stock
 NKTX,"Nkarta, Inc.",stock
+NLST,"Netlist, Inc.",stock
 NMAD,"Nomad Power Solutions, Inc.",stock
 NMFC,New Mountain Finance Corporation,stock
 NMIH,NMI Holdings Inc,stock
@@ -3362,7 +3366,6 @@ PSIG,PS International Group Ltd.,stock
 PSIX,"Power Solutions International, Inc.",stock
 PSL,Invesco Dorsey Wright Consumer Staples Momentum ETF,etf
 PSMT,"PriceSmart, Inc.",stock
-PSNL,"Personalis, Inc.",stock
 PSNY,Polestar Automotive Holding UK Limited,stock
 PSNYW,Polestar Automotive Holding UK Limited,stock
 PSQL,Pasqal Holding SA,stock
@@ -3500,6 +3503,7 @@ QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,etf
 RAA,SMI 3Fourteen REAL Asset Allocation ETF,etf
 RACC,Research Alliance Corporation III,stock
 RACD,Research Alliance Corporation IV,stock
+RACV,Research Alliance Corporation V,stock
 RADD,AB US Research Advanced ETF,etf
 RADX,Radiopharm Theranostics Limited,stock
 RAIL,"Freightcar America, Inc.",stock
@@ -4834,7 +4838,6 @@ AEO,"American Eagle Outfitters, Inc.",stock
 AEON,"AEON Biopharma, Inc.",stock
 AER,AerCap Holdings N.V.,stock
 AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10)",stock
-AES,The AES Corporation,stock
 AESB,Harbor AlphaEdge Small Cap Core ETF,etf
 AESG,Harbor AlphaEdge Small Cap Growth ETF,etf
 AESI,Atlas Energy Solutions Inc.,stock
@@ -5970,6 +5973,7 @@ CPNJ,Calamos Nasdaq,etf
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF,etf
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,etf
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,etf
+CPQL,Counterpoint Quantitative Large Equity ETF,etf
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF,etf
 CPRI,Capri Holdings Limited,stock
 CPRJ,Calamos Russell 2000 Structured Alt Protection ETF  July,etf
@@ -6299,6 +6303,7 @@ DIG,ProShares Ultra Energy,etf
 DIHP,Dimensional International High Profitability ETF,etf
 DIM,WisdomTree International MidCap Dividend Fund,etf
 DIN,"Dine Brands Global, Inc.",stock
+DINK,Roundhill S&P 500 Defensive Income ETF,etf
 DINO,HF Sinclair Corporation,stock
 DINT,Davis Select International ETF,etf
 DIPR,Corgi Space & Satellite Communications ETF,etf
@@ -6385,6 +6390,7 @@ DRAM,Roundhill Memory ETF,etf
 DRAY,YieldMax DKNG Option Income Strategy ETF,etf
 DRD,DRDGOLD Limited American Depositary Shares,stock
 DRES,GMO Domestic Resilience ETF,etf
+DRFT,The Sector Rotation Long/Short ETF,etf
 DRGN,Themes China Generative Artificial Intelligence ETF,etf
 DRI,"Darden Restaurants, Inc.",stock
 DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,etf
@@ -7429,10 +7435,12 @@ GSBD,"Goldman Sachs BDC, Inc.",stock
 GSC,Goldman Sachs Small Cap Equity ETF,etf
 GSCZ,Goldman Sachs Securitized Income ETF,etf
 GSEE,Goldman Sachs MarketBeta Emerging Markets Equity ETF,etf
+GSEF,GuideStone Funds Equity Index ETF,etf
 GSEP,FT Vest U.S. Equity Moderate Buffer ETF,etf
 GSEU,Goldman Sachs ActiveBeta Europe Equity ETF,etf
 GSEW,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,etf
 GSG,iShares GSCI Commodity-Indexed Trust Fund,etf
+GSGF,GuideStone Funds Growth Equity Index ETF,etf
 GSID,Goldman Sachs MarketBeta International Equity ETF,etf
 GSIE,Goldman Sachs ActiveBeta International Equity ETF,etf
 GSJY,Goldman Sachs ActiveBeta Japan Equity ETF,etf
@@ -7446,7 +7454,9 @@ GSSC,GS ActiveBeta U.S. Small Cap Equity ETF,etf
 GSST,Goldman Sachs Ultra Short Bond ETF,etf
 GSUI,Grayscale Sui Staking ETF,etf
 GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,etf
+GSVF,GuideStone Funds Value Equity Index ETF,etf
 GSWO,Goldman Sachs ActiveBeta World Equity ETF,etf
+GSXF,GuideStone Funds International Equity Index ETF,etf
 GSY,Invesco Ultra Short Duration ETF,etf
 GTE,Gran Tierra Energy Inc.,stock
 GTEK,Goldman Sachs Future Tech Leaders Equity ETF,etf
@@ -7742,7 +7752,6 @@ IBIM,iShares iBonds Oct 2036 Term TIPS ETF,etf
 IBLC,iShares Blockchain and Tech ETF,etf
 IBLY,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF,etf
 IBM,International Business Machines Corporation,stock
-IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,etf
 IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,etf
 IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,etf
 IBMR,iShares iBonds Dec 2029 Term Muni Bond ETF,etf
@@ -8176,7 +8185,7 @@ JPIE,JPMorgan Income ETF,etf
 JPIN,JPMorgan Diversified Return International Equity ETF,etf
 JPLD,JPMorgan Limited Duration Bond ETF,etf
 JPM,JP Morgan Chase & Co.,stock
-JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,etf
+JPMB,JPMorgan Active USD Emerging Markets Bond ETF,etf
 JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,etf
 JPND,MicroSectors -3x Short Japan ETNs,etf
 JPNU,MicroSectors 3x Long Japan ETNs,etf
@@ -8988,7 +8997,6 @@ NFLW,Roundhill NFLX WeeklyPay ETF,etf
 NFLY,YieldMax NFLX Option Income Strategy ETF,etf
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,etf
 NFX,Corgi NFLX 2x Daily ETF,etf
-NG,Novagold Resources Inc.,stock
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",stock
 NGIF,Nuveen Global Infrastructure Fund: ETF Class Shares,etf
 NGS,"Natural Gas Services Group, Inc.",stock
@@ -9374,7 +9382,6 @@ PBOT,Pictet AI & Automation ETF,etf
 PBP,Invesco S&P 500 BuyWrite ETF,etf
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,stock
 PBSE,PGIM S&P 500 Buffer 20 ETF,etf
-PBT,Permian Basin Royalty Trust,stock
 PBTP,Invesco 0-5 Yr US TIPS ETF,etf
 PBUS,Invesco MSCI USA ETF,etf
 PBW,Invesco WilderHill Clean Energy ETF,etf
@@ -10501,7 +10508,6 @@ SSMR,Sunshine Silver Mining & Refining Company,stock
 SSO,ProShares Ultra S&P500,etf
 SSPC,Leverage Shares 2X Short SPCX Daily ETF,etf
 SSPY,Stratified LargeCap Index ETF,etf
-SST,"System1, Inc.",stock
 SSTK,"Shutterstock, Inc.",stock
 SSUS,Day Hagan Smart Sector ETF,etf
 SSXU,Day Hagan Smart Sector International ETF,etf
