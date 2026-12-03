@@ -1332,6 +1332,7 @@ ELOG,Eastern International Ltd.,stock
 ELOL,Leverage Shares 100% TSLA AND 100% SPCX Daily ETF,etf
 ELOX,"Eloxx Pharmaceuticals, Inc.",stock
 ELPW,Elong Power Holding Limited,stock
+ELRY,"Elroy Air, Inc.",stock
 ELTK,Eltek Ltd.,stock
 ELTX,"Elicio Therapeutics, Inc.",stock
 ELUT,"Elutia, Inc.",stock
@@ -2206,7 +2207,6 @@ IPVV,"InterPrivate Investment Partners V, Inc.",stock
 IPW,iPower Inc.,stock
 IPWR,Ideal Power Inc.,stock
 IPX,IperionX Limited,stock
-IPXG,Inection Point Acquisition Corp. VII,stock
 IQ,"iQIYI, Inc.",stock
 IQGR,Astoria International Quality Growth Kings ETF,etf
 IQMX,IQM Quantum Computers Oyj,stock
@@ -3220,6 +3220,7 @@ PEY,Invesco High Yield Equity Dividend Achievers ETF,etf
 PEZ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,etf
 PFAI,Pinnacle Food Group Limited,stock
 PFDE,Pathfinder Disciplined US Equity ETF,etf
+PFDM,Pathfinder Disciplined Midcap Equity ETF,etf
 PFF,iShares Preferred and Income Securities ETF,etf
 PFG,Principal Financial Group Inc,stock
 PFI,Invesco Dorsey Wright Financial Momentum ETF,etf
@@ -3825,7 +3826,6 @@ SLBT,SL Science Holding Limited,stock
 SLDB,Solid Biosciences Inc.,stock
 SLDE,"Slide Insurance Holdings, Inc.",stock
 SLDP,"Solid Power, Inc.",stock
-SLE,"Super League Enterprise, Inc.",stock
 SLGB,Smart Logistics Global Limited,stock
 SLGL,Sol-Gel Technologies Ltd.,stock
 SLM,SLM Corporation,stock
@@ -3987,6 +3987,7 @@ SUJA,"Suja Life, Inc.",stock
 SUMA,SUMA Acquisition Corporation,stock
 SUNE,"SUNation Energy, Inc.",stock
 SUNS,"Sunrise Realty Trust, Inc.",stock
+SUPA,"Superplanet, Inc.",stock
 SUPN,"Supernus, Inc.",stock
 SUPP,TCW Transform Supply Chain ETF,etf
 SUPX,SuperX AI Technology Limited,stock
@@ -4076,7 +4077,6 @@ TDUP,ThredUp Inc.,stock
 TDWD,Tailwind 2.0 Acquisition Corp.,stock
 TEAD,Teads Holding Co.,stock
 TEAM,Atlassian Corporation,stock
-TECH,Bio-Techne Corp,stock
 TECX,"Tectonic Therapeutic, Inc.",stock
 TECY,GraniteShares YieldBOOST Technology ETF,etf
 TEKX,State Street Galaxy Transformative Tech Accelerators ETF,etf
@@ -4638,6 +4638,7 @@ XP,XP Inc.,stock
 XPEG,Leverage Shares 2X Long XPEV Daily ETF,etf
 XPEL,"XPEL, Inc.",stock
 XPON,"Expion Energy, Inc.",stock
+XPU,KICK CPU Index ETF,etf
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,etf
 XRAY,DENTSPLY SIRONA Inc.,stock
 XRPC,Canary XRP ETF,etf
@@ -4826,6 +4827,7 @@ ADPV,Adaptiv Select ETF,etf
 ADT,ADT Inc.,stock
 ADVE,Matthews Asia Dividend Active ETF,etf
 ADX,Adams Diversified Equity Fund Inc.,stock
+AECO,Wedbush Analog Economy ETF,etf
 AEE,Ameren Corporation,stock
 AEF,"abrdn Emerging Markets ex-China Fund, Inc.",stock
 AEG,Aegon Ltd. New York Registry Shares,stock
@@ -5493,7 +5495,7 @@ BMO,Bank Of Montreal,stock
 BMSI,BNY Mellon Muti-Sector Income ETF,etf
 BMVP,Invesco Bloomberg MVP Multi-factor ETF,etf
 BMY,Bristol-Myers Squibb Company,stock
-BN,Brookfield Corporation Class A Limited Voting Shares,stock
+BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,stock
 BNAV,Amplify Fairlead Tactical Bitcoin ETF,etf
 BNDC,Northern Trust Core Bond ETF,etf
 BNDD,Quadratic Deflation ETF,etf
@@ -5509,7 +5511,6 @@ BNMC,Corgi BMNR 2x Daily ETF,etf
 BNO,"United States Brent Oil Fund, LP ETV",etf
 BNOV,Innovator U.S. Equity Buffer ETF,etf
 BNS,Bank Nova Scotia Halifax Pfd 3,stock
-BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,stock
 BNY,The Bank of New York Mellon Corporation,stock
 BOAT,SonicShares Global Shipping ETF,etf
 BOBP,CORE16 Best of Breed Premier Index ETF,etf
@@ -5973,6 +5974,7 @@ CPNJ,Calamos Nasdaq,etf
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF,etf
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,etf
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,etf
+CPQI,Counterpoint Quantitative International Equity ETF,etf
 CPQL,Counterpoint Quantitative Large Equity ETF,etf
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF,etf
 CPRI,Capri Holdings Limited,stock
@@ -6186,6 +6188,7 @@ DDL,Dingdong (Cayman) Limited American Depositary Shares (each two representing 
 DDLS,WisdomTree Dynamic International SmallCap Equity Fund,etf
 DDM,ProShares Ultra Dow30,etf
 DDNQ,Innovator Growth-100 Dual Directional 5 Buffer ETF,etf
+DDRX,Themes Memory ETF,etf
 DDS,"Dillard's, Inc.",stock
 DDSQ,Innovator Equity Dual Directional 5 Buffer ETF,etf
 DDT,Dillard's Capital Trust I,stock
@@ -6840,6 +6843,7 @@ FBY,YieldMax META Option Income Strategy ETF,etf
 FC,Franklin Covey Company,stock
 FCBD,Frontier Asset Core Bond ETF,etf
 FCBM,"First Carolina Financial Services, Inc.",stock
+FCEX,Tradr 2X Long FCEL Daily ETF,etf
 FCF,First Commonwealth Financial Corporation,stock
 FCFY,First Trust S&P 500 Diversified Free Cash Flow ETF,etf
 FCG,First Trust Natural Gas ETF,etf
@@ -8143,6 +8147,7 @@ JHS,John Hancock Income Securities Trust,stock
 JHSC,John Hancock Multifactor Small Cap ETF,etf
 JHX,James Hardie Industries plc.,stock
 JIDE,JPMorgan International Dynamic ETF,etf
+JIDG,John Hancock International Dynamic Growth Select ETF,etf
 JIG,JPMorgan International Growth ETF,etf
 JIII,Janus Henderson Income ETF,etf
 JILL,"J. Jill, Inc.",stock
@@ -8645,6 +8650,7 @@ MEI,"Methode Electronics, Inc.",stock
 MEIB,Direxion META Defined Income Boost ETF,etf
 MEM,Matthews Emerging Markets Equity Active ETF,etf
 MEME,Roundhill Meme Stock ETF,etf
+MEMT,Tradr Triple Threat 2X Long Memory Daily ETF,etf
 MEMX,Matthews Emerging Markets ex China Active ETF,etf
 MET,"MetLife, Inc.",stock
 METG,Leverage Shares 2X Long META Daily ETF,etf
@@ -8737,6 +8743,7 @@ MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,etf
 MLPX,Global X MLP & Energy Infrastructure ETF,etf
 MLR,"Miller Industries, Inc.",stock
 MLRG,iShares MSCI USA ETF,etf
+MLRX,iShares MSCI USA Select Screened ETF,etf
 MLSS,"Milestone Scientific, Inc.",stock
 MMA,Mixed Martial Arts Group Limited,stock
 MMAR,Pacer Swan SOS Moderate March ETF,etf
@@ -8809,6 +8816,7 @@ MRP,"Millrose Properties, Inc.",stock
 MRSH,Marsh,stock
 MRSK,Toews Agility Shares Managed Risk ETF,etf
 MRT,"Marti Technologies, Inc.",stock
+MRVQ,Tradr 2X Short MRVL Daily ETF,etf
 MRVX,Corgi MRVL 2x Daily ETF,etf
 MS,Morgan Stanley,stock
 MSA,MSA Safety Incorporated,stock
@@ -8997,6 +9005,7 @@ NFLW,Roundhill NFLX WeeklyPay ETF,etf
 NFLY,YieldMax NFLX Option Income Strategy ETF,etf
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,etf
 NFX,Corgi NFLX 2x Daily ETF,etf
+NG,NovaGold Corp Voting,stock
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",stock
 NGIF,Nuveen Global Infrastructure Fund: ETF Class Shares,etf
 NGS,"Natural Gas Services Group, Inc.",stock
@@ -9145,7 +9154,7 @@ NVDW,Roundhill NVDA WeeklyPay ETF,etf
 NVDX,T-Rex 2X Long NVIDIA Daily Target ETF,etf
 NVDY,YieldMax NVDA Option Income Strategy ETF,etf
 NVG,Nuveen AMT-Free Municipal Credit Income Fund,stock
-NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),stock
+NVGS,Navigator Gas plc,stock
 NVIB,Direxion NVDA Defined Income Boost ETF,etf
 NVII,REX NVDA Growth & Income ETF,etf
 NVIR,Horizon Kinetics Energy and Remediation ETF,etf
@@ -9187,6 +9196,7 @@ OACP,OneAscent Core Plus Bond ETF,etf
 OAEM,OneAscent Emerging Markets ETF,etf
 OAIM,OneAscent International Equity ETF,etf
 OAIW,OpenAI Lab Ecosystem ETF,etf
+OAKB,Oakmark Bond Fund: ETF Class Shares,etf
 OAKG,Oakmark Global Large Cap ETF,etf
 OAKI,Oakmark International Large Cap ETF,etf
 OAKL,Oakmark U.S. Concentrated ETF,etf
@@ -9280,6 +9290,7 @@ OPLN,"OPENLANE, Inc.",stock
 OPP,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc.",stock
 OPPE,WisdomTree European Opportunities Fund,etf
 OPPG,WisdomTree GeoAlpha Opportunities Fund,etf
+OPTC,Themes Optical ETF,etf
 OPTO,Tuttle Capital Photonics Income Blast ETF,etf
 OPTT,"Ocean Power Technologies, Inc.",stock
 OPTU,"Optimum Communications, Inc.",stock
@@ -9382,6 +9393,7 @@ PBOT,Pictet AI & Automation ETF,etf
 PBP,Invesco S&P 500 BuyWrite ETF,etf
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,stock
 PBSE,PGIM S&P 500 Buffer 20 ETF,etf
+PBT,"PBT Land and Minerals, Inc.",stock
 PBTP,Invesco 0-5 Yr US TIPS ETF,etf
 PBUS,Invesco MSCI USA ETF,etf
 PBW,Invesco WilderHill Clean Energy ETF,etf
@@ -9773,6 +9785,7 @@ QTWO,"Q2 Holdings, Inc.",stock
 QUA,Corgi QBTS 2x Daily ETF,etf
 QUAD,"Quad Graphics, Inc",stock
 QUAL,iShares MSCI USA Quality Factor ETF,etf
+QUAT,Tradr Triple Threat 2X Long Quantum Daily ETF,etf
 QUBX,Tradr 2X Long QUBT Daily ETF,etf
 QUIZ,Zacks Quality International ETF,etf
 QUS,State Street SPDR MSCI USA StrategicFactors ETF,etf
@@ -10387,6 +10400,7 @@ SOXY,YieldMax Target 12 Semiconductor Option Income ETF,etf
 SOYB,Teucrium Soybean Fund ETV,etf
 SPAB,State Street SPDR Portfolio Aggregate Bond Index ETF,etf
 SPAL,GraniteShares 2x Long SpaceX Daily ETF,etf
+SPAT,Tradr Triple Threat 2X Long Space Daily ETF,etf
 SPAX,T-REX 2X Long SPCX Daily Target ETF,etf
 SPB,"Spectrum Brands Holdings, Inc.",stock
 SPBO,State Street SPDR Portfolio Corporate Bond Index ETF,etf
@@ -11203,6 +11217,7 @@ VKI,Invesco Advantage Municipal Income Trust II,stock
 VKQ,Invesco Municipal Trust,stock
 VLN,Valens Semiconductor Ltd.,stock
 VLO,Valero Energy Corporation,stock
+VLOX,Tradr 2X Long VLO Daily ETF,etf
 VLRS,"Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates",stock
 VLT,Invesco High Income Trust II,stock
 VLTO,Veralto Corp,stock
@@ -11598,6 +11613,7 @@ XUDV,Franklin U.S. Dividend Booster Index ETF,etf
 XUSP,Innovator Uncapped Accelerated U.S. Equity ETF,etf
 XV,Simplify Target 15 Distribution ETF,etf
 XVAD,FT Vest AMD & Target Income ETF,etf
+XVAI,FT Vest ANT & Target Income ETF,etf
 XVAP,FT Vest AAPL & Target Income ETF,etf
 XVAZ,FT Vest AMZN & Target Income ETF,etf
 XVGL,FT Vest GOOG & Target Income ETF,etf
