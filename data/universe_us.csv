@@ -811,7 +811,6 @@ CCEC,Capital Clean Energy Carriers Corp.,stock
 CCEP,Coca-Cola Europacific Partners plc,stock
 CCFE,Concourse Capital Focused Equity ETF,etf
 CCG,Cheche Group Inc.,stock
-CCHH,CCH Holdings Ltd,stock
 CCHP,Global X China Semiconductor ETF,etf
 CCII,Cohen Circle Acquisition Corp. II,stock
 CCLD,"CareCloud, Inc.",stock
@@ -1016,7 +1015,6 @@ CPAG,F/m Compoundr U.S. Aggregate Bond ETF,etf
 CPB,The Campbell's Company,stock
 CPBI,"Central Plains Bancshares, Inc.",stock
 CPHC,Canterbury Park Holding Corporation,stock
-CPHY,F/m Compoundr High Yield Bond ETF,etf
 CPIX,Cumberland Pharmaceuticals Inc.,stock
 CPLS,AB Core Plus Bond ETF,etf
 CPOP,"Pop Culture Group Co., Ltd",stock
@@ -1314,7 +1312,7 @@ EGGQ,NestYield Visionary ETF,etf
 EGHA,EGH Acquisition Corp.,stock
 EGHT,8x8 Inc,stock
 EH,EHang Holdings Limited,stock
-EHGO,Eshallgo Inc.,stock
+EHGO,Eshallgo International Inc,stock
 EHLD,Euroholdings Ltd.,stock
 EHLS,Even Herd Long Short ETF,etf
 EHTH,"eHealth, Inc.",stock
@@ -1508,6 +1506,7 @@ FDT,First Trust Developed Markets Ex-US AlphaDEX Fund,etf
 FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,etf
 FDTX,Fidelity Disruptive Technology ETF,etf
 FDUS,Fidus Investment Corporation,stock
+FDVS,Foodverse Holding Limited,stock
 FEAM,"5E Advanced Materials, Inc.",stock
 FEBO,Fenbo Holdings Limited,stock
 FEIM,"Frequency Electronics, Inc.",stock
@@ -5969,6 +5968,7 @@ CPHI,"China Pharma Holdings, Inc.",stock
 CPII,American Beacon Ionic Inflation Protection ETF,etf
 CPK,Chesapeake Utilities Corporation,stock
 CPLB,NYLIM MacKay Core Plus Bond ETF,etf
+CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,etf
 CPNG,"Coupang, Inc.",stock
 CPNJ,Calamos Nasdaq,etf
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF,etf
@@ -7403,7 +7403,6 @@ GPC,Genuine Parts Company,stock
 GPGI,"GPGI, Inc.",stock
 GPI,"Group 1 Automotive, Inc.",stock
 GPK,Graphic Packaging Holding Company,stock
-GPMT,Granite Point Mortgage Trust Inc.,stock
 GPN,Global Payments Inc.,stock
 GPOR,Gulfport Energy Corporation,stock
 GPRK,Geopark Ltd,stock
@@ -7707,6 +7706,7 @@ HYSD,Columbia Short Duration High Yield ETF,etf
 HYT,"Blackrock Corporate High Yield Fund, Inc.",stock
 HYTI,FT Vest High Yield & Target Income ETF,etf
 HYTR,Counterpoint High Yield Trend ETF,etf
+HYUG,Leverage Shares Hyundai Group ETF,etf
 HYUP,Xtrackers High Beta High Yield Bond ETF,etf
 HZN,Bright Horizon Energy Corporation,stock
 IACL,GraniteShares US 100 Autocallable Income ETF,etf
@@ -9109,6 +9109,7 @@ NSP,"Insperity, Inc.",stock
 NSRX,Nasus Pharma Ltd.,stock
 NSTR,"NorthStar Earth & Space Enterprises, Inc.",stock
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting,stock
+NTH,"Nth Cycle Holdings, Inc.",stock
 NTIP,"Network-1 Technologies, Inc.",stock
 NTR,Nutrien Ltd.,stock
 NTRL,First Trust Equity Market Neutral ETF,etf
@@ -10064,6 +10065,7 @@ SAM,"Boston Beer Company, Inc. (The)",stock
 SAMM,Strategas Macro Momentum ETF,etf
 SAMO,Samos Energy Acquisition Corporation,stock
 SAMT,Strategas Macro Thematic Opportunities ETF,etf
+SAMU,Leverage Shares Samsung Group ETF,etf
 SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",stock
 SAP,SAP  SE ADS,stock
 SAPH,SAP SE ADRhedged,etf
@@ -10252,7 +10254,6 @@ SIMX,Corgi SIMO 2x Daily ETF,etf
 SIND,Sinda Ltd.,stock
 SIO,Touchstone Strategic Income ETF,etf
 SIOO,VistaShares Target 15 S&P 100 Distribution ETF,etf
-SITC,SITE Centers Corp.,stock
 SITE,"SiteOne Landscape Supply, Inc.",stock
 SITX,Tradr 2X Long SITM Daily ETF,etf
 SIVR,abrdn Physical Silver Shares ETF,etf
@@ -10275,6 +10276,7 @@ SJT,San Juan Basin Royalty Trust,stock
 SK,Corgi SK hynix 2x Daily ETF,etf
 SKE,Skeena Resources Limited,stock
 SKF,ProShares UltraShort Financials,etf
+SKHH,Leverage Shares SK Group ETF,etf
 SKHL,Direxion Daily SK Hynix Bull 2X ETF,etf
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,etf
 SKHU,ProShares Ultra SK hynix,etf
@@ -10730,7 +10732,6 @@ THLV,THOR Equal Weight Low Volatility ETF,etf
 THM,"International Tower Hill Mines, Ltd. Ordinary Shares (Canada)",stock
 THMR,THOR AdaptiveRisk Dynamic ETF,etf
 THNQ,ROBO Global Artificial Intelligence ETF,etf
-THNR,Amplify Weight Loss Drug & Treatment ETF,etf
 THO,"Thor Industries, Inc.",stock
 THOR,Thornburg Premium Income Builder ETF,etf
 THQ,abrdn Healthcare Opportunities Fund,stock
@@ -10988,7 +10989,6 @@ UCON,First Trust Smith Unconstrained Bond ETF,etf
 UCOP,ProShares Ultra Copper K-1 Free ETF,etf
 UCTX,Corgi UCTT 2x Daily ETF,etf
 UDEC,Innovator U.S. Equity Ultra Buffer ETF,etf
-UDI,USCF Dividend Income Fund,etf
 UDIV,Franklin U.S. Core Dividend Tilt Index ETF,etf
 UDN,Invesco DB USD Index Bearish ETF,etf
 UDOW,ProShares UltraPro Dow30,etf
