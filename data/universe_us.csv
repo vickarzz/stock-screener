@@ -4884,7 +4884,6 @@ AHBM,Amplify Top 10 Asia Memory ETF,etf
 AHLT,AHL Trend ETF,etf
 AHR,"American Healthcare REIT, Inc.",stock
 AHRT,"AH Realty Trust, Inc.",stock
-AHT,Ashford Hospitality Trust Inc,stock
 AHYB,American Century Select High Yield ETF,etf
 AI,"C3.ai, Inc.",stock
 AIB,AIB Data Centers Inc.,stock
@@ -8123,7 +8122,7 @@ JETU,MAX Airlines 3X Leveraged ETNs,etf
 JFLI,JPMorgan Flexible Income ETF,etf
 JFLX,JPMorgan Flexible Debt ETF,etf
 JFR,Nuveen Floating Rate Income Fund,stock
-JGH,Nuveen Global High Income Fund,stock
+JGH,Nuveen Global Credit Income Fund,stock
 JGRO,JPMorgan Active Growth ETF,etf
 JGRW,Jensen Quality Growth ETF,etf
 JHAC,John Hancock Fundamental All Cap Core ETF,etf
@@ -8925,7 +8924,6 @@ MYE,"Myers Industries, Inc.",stock
 MYI,"Blackrock MuniYield Quality Fund III, Inc",stock
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,etf
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",stock
-MYND,"Mynd.ai, Inc. American Depositary Shares",stock
 MYO,Myomo Inc.,stock
 MYY,ProShares Short MidCap400,etf
 MZYX,MOZAYYX Acquisition Corp.,stock
@@ -8933,7 +8931,7 @@ MZZ,ProShares UltraShort MidCap400,etf
 NABL,"N-able, Inc.",stock
 NAC,Nuveen California Quality Municipal Income Fund,stock
 NACP,Impact Shares NAACP Minority Empowerment ETF,etf
-NAD,Nuveen Quality Municipal Income Fund,stock
+NAD,Nuveen Municipal Income Fund,stock
 NAIL,Direxion Daily Homebuilders & Supplies Bull 3X ETF,etf
 NAK,"Northern Dynasty Minerals, Ltd.",stock
 NAN,Nuveen New York Quality Municipal Income Fund,stock
@@ -8979,7 +8977,7 @@ NDIV,Amplify Energy & Natural Resources Covered Call ETF,etf
 NDMO,Nuveen Dynamic Municipal Opportunities Fund,stock
 NDOW,Anydrus Advantage ETF,etf
 NE,Noble Corporation plc A,stock
-NEA,Nuveen AMT-Free Quality Municipal Income Fund,stock
+NEA,Nuveen AMT-Free Municipal Income Fund,stock
 NEAR,iShares Short Duration Bond Active ETF,etf
 NEBX,Tradr 2X Long NBIS Daily ETF,etf
 NECK,xETFs AI Bottlenecks ETF,etf
@@ -9048,7 +9046,7 @@ NMB,Simplify National Muni Bond ETF,etf
 NMBL,NovaTide Flexible Allocation ETF,etf
 NMCO,Nuveen Municipal Credit Opportunities Fund,stock
 NMG,Nouveau Monde Graphite Inc.,stock
-NMI,"Nuveen Municipal Income Fund, Inc.",stock
+NMI,"Nuveen Municipal High Income Fund, Inc.",stock
 NML,Neuberger Energy Infrastructure and Income Fund Inc.,stock
 NMR,Nomura Holdings Inc ADR American Depositary Shares,stock
 NMS,Nuveen Minnesota Quality Municipal Income Fund,stock
@@ -9078,7 +9076,7 @@ NOW,"ServiceNow, Inc.",stock
 NOWX,Corgi NOW 2x Daily ETF,etf
 NP,Neptune Insurance Holdings Inc.,stock
 NPB,"Northpointe Bancshares, Inc.",stock
-NPCT,Nuveen Core Plus Impact Fund,stock
+NPCT,Nuveen Credit and Impact Bond Fund,stock
 NPFE,NPF Core Equity ETF,etf
 NPK,"National Presto Industries, Inc.",stock
 NPKI,NPK International Inc.,stock
