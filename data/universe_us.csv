@@ -112,7 +112,6 @@ AEYE,"AudioEye, Inc.",stock
 AFCG,Advanced Flower Capital Inc.,stock
 AFDM,First Trust Active Factor International ETF,etf
 AFEM,First Trust Active Factor Emerging Markets ETF,etf
-AFJK,"Aimei Health Technology Co., Ltd",stock
 AFOS,ARS Focused Opportunity Strategy ETF,etf
 AFRI,Forafric Global PLC,stock
 AFRM,"Affirm Holdings, Inc.",stock
@@ -528,7 +527,6 @@ BENF,Beneficient,stock
 BESO,GSR Crypto Core3 ETF,etf
 BETR,Better Home & Finance Holding Company,stock
 BFC,Bank First Corporation,stock
-BFLR,"BlueFlare, Inc.",stock
 BFLX,iShares Flexible Equity Active ETF,etf
 BFRG,"Bullfrog AI Holdings, Inc.",stock
 BFRI,Biofrontera Inc.,stock
@@ -1662,7 +1660,6 @@ FTGS,First Trust Growth Strength ETF,etf
 FTH,"Faeth Therapeutics, Inc.",stock
 FTHA,Forefront Tech Holdings Acquisition Corp,stock
 FTHI,First Trust BuyWrite Income ETF,etf
-FTHM,Fathom Holdings Inc.,stock
 FTLF,"FitLife Brands, Inc.",stock
 FTNT,"Fortinet, Inc.",stock
 FTQI,First Trust Nasdaq BuyWrite Income ETF,etf
@@ -2266,7 +2263,6 @@ JANX,"Janux Therapeutics, Inc.",stock
 JAPN,Horizon Kinetics Japan Owner Operator ETF,etf
 JATT,JATT II Acquisition Corp,stock
 JAZZ,Jazz Pharmaceuticals plc,stock
-JBDI,JBDI Holdings Limited,stock
 JBHT,"J.B. Hunt Transport Services, Inc.",stock
 JBIO,"Jade Biosciences, Inc.",stock
 JBLU,JetBlue Airways Corporation,stock
@@ -3059,8 +3055,8 @@ OMCL,"Omnicell, Inc.",stock
 OMDA,"Omada Health, Inc.",stock
 OMER,Omeros Corporation,stock
 OMEX,"Odyssey Marine Exploration, Inc.",stock
-OMH,Ohmyhome Limited,stock
 OMSE,OMS Energy Technologies Inc.,stock
+OMSW,Ohmyswift Limited,stock
 ON,ON Semiconductor Corporation,stock
 ONB,Old National Bancorp,stock
 ONC,BeOne Medicines Ltd.,stock
@@ -4093,7 +4089,6 @@ TFGZ,Thornburg Focus Growth Fund,etf
 TFNS,T. Rowe Price Financials ETF,etf
 TFSL,TFS Financial Corporation,stock
 TGHL,The GrowHub Limited,stock
-TGL,Treasure Global Inc.,stock
 TGRZ,China AI Tigers LLM ETF,etf
 TGTX,"TG Therapeutics, Inc.",stock
 TH,Target Hospitality Corp.,stock
@@ -4216,6 +4211,7 @@ TSDD,GraniteShares 2x Short TSLA Daily ETF,etf
 TSEE,T. Rowe Price Small Cap ETF,etf
 TSEL,Touchstone Sands Capital US Select Growth ETF,etf
 TSEM,Tower Semiconductor Ltd.,stock
+TSGB,Treasure Global Inc.,stock
 TSHA,"Taysha Gene Therapies, Inc.",stock
 TSIE,Thrivent Securitized Income ETF,etf
 TSL,GraniteShares 1.25x Long TSLA Daily ETF,etf
@@ -4728,6 +4724,7 @@ ZURA,Zura Bio Limited,stock
 ZVRA,"Zevra Therapeutics, Inc.",stock
 ZYBT,Zhengye Biotechnology Holding Limited,stock
 ZYME,Zymeworks Inc.,stock
+ZYMX,JBDI Holdings Limited,stock
 ZYN,PTL LTD,stock
 A,"Agilent Technologies, Inc.",stock
 AA,Alcoa Corporation,stock
@@ -7561,6 +7558,7 @@ HESM,Hess Midstream LP Class A Representing Limited Partner Interests,stock
 HEWJ,iShares Currency Hedged MSCI Japan ETF,etf
 HEZU,iShares Currency Hedged MSCI Eurozone ETF,etf
 HF,DGA Core Plus Absolute Return ETF,etf
+HFA,NAA Allocation ETF,etf
 HFEQ,Unlimited HFEQ Equity Long/Short ETF,etf
 HFGM,Unlimited HFGM Global Macro ETF,etf
 HFGO,Hartford Large Cap Growth ETF,etf
@@ -8924,6 +8922,7 @@ MYE,"Myers Industries, Inc.",stock
 MYI,"Blackrock MuniYield Quality Fund III, Inc",stock
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,etf
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",stock
+MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75)",stock
 MYO,Myomo Inc.,stock
 MYY,ProShares Short MidCap400,etf
 MZYX,MOZAYYX Acquisition Corp.,stock
@@ -10098,6 +10097,7 @@ SCD,LMP Capital and Income Fund Inc.,stock
 SCDV,Bahl & Gaynor Small Cap Dividend ETF,etf
 SCEC,Sterling Capital Enhanced Core Bond ETF,etf
 SCEP,Sterling Capital Hedged Equity Premium Income ETF,etf
+SCFL,Sterling Capital Large Cap Value Focused Factor ETF,etf
 SCHA,Schwab U.S. Small-Cap ETF,etf
 SCHB,Schwab U.S. Broad Market ETF,etf
 SCHC,Schwab International Small-Cap Equity ETF,etf
@@ -10131,14 +10131,17 @@ SCM,Stellus Capital Investment Corporation,stock
 SCMB,Schwab Municipal Bond ETF,etf
 SCMC,Sterling Capital Multi-Strategy Income ETF,etf
 SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF,etf
+SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,etf
 SCNM,Sterling Capital National Municipal Bond ETF,etf
 SCO,ProShares UltraShort Bloomberg Crude Oil,etf
 SCOP,Sprott Physical Copper Trust Units,etf
 SCOW,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,etf
 SCSB,Sterling Capital Short Duration Bond ETF,etf
 SCSE,Corgi U.S. Small-Cap 15% Structured Buffer ETF,etf
+SCSV,Sterling Capital Small Cap Value ETF,etf
 SCUB,Sterling Capital Ultra Short Bond ETF,etf
 SCUS,Schwab Ultra-Short Income ETF,etf
+SCVA,Sterling Capital Virginia Intermediate Tax-Free ETF,etf
 SCYB,Schwab High Yield Bond ETF,etf
 SD,"SandRidge Energy, Inc.",stock
 SDCI,USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund,etf
@@ -10322,6 +10325,7 @@ SMCP,SMART Mid Cap ETF,etf
 SMCY,YieldMax SMCI Option Income Strategy ETF,etf
 SMDC,Nomura Small and Mid Cap ETF,etf
 SMDD,UltraPro Short MidCap400,etf
+SMDS,"DS Smith plc American Depositary Shares, each representing five (5)",stock
 SMDV,ProShares Russell 2000 Dividend Growers ETF,etf
 SMDX,Intech S&P Small-Mid Cap Diversified Alpha ETF,etf
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),stock
