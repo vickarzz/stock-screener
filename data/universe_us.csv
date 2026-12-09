@@ -362,7 +362,6 @@ ASML,ASML Holding N.V.,stock
 ASMU,Direxion Daily ASML Bull 2X ETF,etf
 ASND,Ascendis Pharma A/S,stock
 ASO,"Academy Sports and Outdoors, Inc.",stock
-ASPC,A SPAC III Acquisition Corp.,stock
 ASPE,"Aspen Neuroscience, Inc.",stock
 ASPI,ASP Isotopes Inc.,stock
 ASPS,Altisource Portfolio Solutions S.A.,stock
@@ -586,7 +585,7 @@ BLKB,"Blackbaud, Inc.",stock
 BLLN,"BillionToOne, Inc.",stock
 BLMN,"Bloomin' Brands, Inc.",stock
 BLNE,"Beeline Holdings, Inc.",stock
-BLNK,Blink Charging Co.,stock
+BLNK,Blink Energy Co.,stock
 BLRK,Bluerock Acquisition Corp.,stock
 BLRX,BioLineRx Ltd.,stock
 BLSM,"BlossomHill Therapeutics, Inc.",stock
@@ -1443,10 +1442,12 @@ EXYN,"Exyn Technologies, Inc.",stock
 EYE,"National Vision Holdings, Inc.",stock
 EYEG,AB Corporate Bond ETF,etf
 EYPT,"EyePoint, Inc.",stock
+EZAI,AlphaDroid NextGen Defensive Momentum ETF,etf
 EZGO,EZGO Technologies Ltd.,stock
 EZMO,AlphaDroid Broad Markets Momentum ETF,etf
 EZPW,"EZCORP, Inc.",stock
 EZRO,AlphaDroid Defensive Sector Rotation ETF,etf
+EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,etf
 FA,First Advantage Corporation,stock
 FAAA,Fidelity AAA CLO ETF,etf
 FAAR,First Trust Alternative Absolute Return Strategy ETF,etf
@@ -2261,7 +2262,6 @@ JAGX,"Jaguar Health, Inc.",stock
 JAKK,"JAKKS Pacific, Inc.",stock
 JANX,"Janux Therapeutics, Inc.",stock
 JAPN,Horizon Kinetics Japan Owner Operator ETF,etf
-JATT,JATT II Acquisition Corp,stock
 JAZZ,Jazz Pharmaceuticals plc,stock
 JBHT,"J.B. Hunt Transport Services, Inc.",stock
 JBIO,"Jade Biosciences, Inc.",stock
@@ -2394,7 +2394,6 @@ KYMR,"Kymera Therapeutics, Inc.",stock
 KYNB,"Kyntra Bio, Inc.",stock
 KYTX,"Kyverna Therapeutics, Inc.",stock
 KZIA,Kazia Therapeutics Limited,stock
-LAB,Standard BioTools Inc.,stock
 LABT,Lakewood-Amedex Biotherapeutics Inc.,stock
 LAES,SEALSQ Corp,stock
 LAFA,LaFayette Acquisition Corp.,stock
@@ -3586,6 +3585,7 @@ RIME,"Algorhythm Holdings, Inc.",stock
 RING,iShares MSCI Global Gold Miners ETF,etf
 RINT,Russell Investments International Developed Equity ETF,etf
 RIOT,"Riot Platforms, Inc.",stock
+RITR,Reitar Logtech Holdings Limited,stock
 RIVN,"Rivian Automotive, Inc.",stock
 RJET,Republic Airways Holdings Inc.,stock
 RKDA,"Arcadia Biosciences, Inc.",stock
@@ -4175,6 +4175,7 @@ TRGS,TRG Latin America Acquisitions Corp.,stock
 TRI,Thomson Reuters Corp,stock
 TRIB,Trinity Biotech plc,stock
 TRIP,"TripAdvisor, Inc.",stock
+TRLN,"Treeline Biosciences, Inc.",stock
 TRMB,Trimble Inc.,stock
 TRMD,TORM plc,stock
 TRMK,Trustmark Corporation,stock
@@ -7298,6 +7299,7 @@ GHYG,iShares US & Intl High Yield Corp Bond ETF,etf
 GIAX,Nicholas Global Equity and Income ETF,etf
 GIB,CGI Inc.,stock
 GIC,Global Industrial Company,stock
+GICP,Guggenheim Core Plus Bond ETF,etf
 GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,etf
 GIGL,Goldman Sachs Corporate Bond ETF,etf
 GII,State Street SPDR S&P Global Infrastructure ETF,etf
