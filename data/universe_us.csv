@@ -288,6 +288,7 @@ ANTX,"AN2 Therapeutics, Inc.",stock
 ANTY,ProShares UltraShort Anthropic,etf
 ANV,GraniteShares Autocallable NVDA ETF,etf
 AOHY,Angel Oak High Yield Opportunities ETF,etf
+AOMC,American Ocean Minerals Corporation,stock
 AOSL,Alpha and Omega Semiconductor Limited,stock
 AOTG,AOT Growth and Innovation ETF,etf
 AOUT,"American Outdoor Brands, Inc.",stock
@@ -544,6 +545,7 @@ BGMS,"Bio Green Med Solution, Inc.",stock
 BGRN,iShares USD Green Bond ETF,etf
 BGRO,iShares Large Cap Growth Active ETF,etf
 BGUS,Baillie Gifford U.S. Equity Growth ETF,etf
+BHAI,BHAV Acquisition Corp II,stock
 BHAV,BHAV Acquisition Corp,stock
 BHDG,Nicholas Bitcoin Tail ETF,etf
 BHF,"Brighthouse Financial, Inc.",stock
@@ -754,6 +756,7 @@ CADL,"Candel Therapeutics, Inc.",stock
 CAE,CAE Inc,stock
 CAES,"Cantor Equity Partners VII, Inc.",stock
 CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,etf
+CAGQ,Calamos Nasdaq Autocallable Growth ETF,etf
 CAI,"Caris Life Sciences, Inc.",stock
 CAII,Collective Acquisition Corp. II,stock
 CAIQ,Calamos Nasdaq Autocallable Income ETF,etf
@@ -811,6 +814,7 @@ CCG,Cheche Group Inc.,stock
 CCHP,Global X China Semiconductor ETF,etf
 CCII,Cohen Circle Acquisition Corp. II,stock
 CCLD,"CareCloud, Inc.",stock
+CCLO,Carbon Collective Long Horizon Core Equity ETF,etf
 CCML,Roundhill MLCC & Electronic Components ETF,etf
 CCNE,CNB Financial Corporation,stock
 CCNR,ALPS/CoreCommodity Natural Resources ETF,etf
@@ -2774,7 +2778,6 @@ MWH,"SOLV Energy, Inc.",stock
 MWYN,"Marwynn Holdings, Inc.",stock
 MXCT,"MaxCyte, Inc.",stock
 MXL,"MaxLinear, Inc",stock
-MYCF,State Street My2026 Corporate Bond ETF,etf
 MYCG,State Street My2027 Corporate Bond ETF,etf
 MYCH,State Street My2028 Corporate Bond ETF,etf
 MYCI,State Street My2029 Corporate Bond ETF,etf
@@ -2793,7 +2796,6 @@ MYHC,State Street My2029 High Yield Corporate Bond ETF,etf
 MYHD,State Street My2030 High Yield Corporate Bond ETF,etf
 MYHE,State Street My2031 High Yield Corporate Bond ETF,etf
 MYHF,State Street My2032 High Yield Corporate Bond ETF,etf
-MYMF,State Street My2026 Municipal Bond ETF,etf
 MYMG,State Street My2027 Municipal Bond ETF,etf
 MYMH,State Street My2028 Municipal Bond ETF,etf
 MYMI,State Street My2029 Municipal Bond ETF,etf
@@ -2808,6 +2810,7 @@ MYX,Maywood Acquisition Corp. 2,stock
 MZTI,The Marzetti Company,stock
 NA,Nano Labs Ltd,stock
 NAAS,NaaS Technology Inc.,stock
+NACB,"National Capital Bancorp, Inc.",stock
 NAGE,"Niagen Bioscience, Inc.",stock
 NAII,"Natural Alternatives International, Inc.",stock
 NAKA,Nakamoto Inc.,stock
@@ -3053,7 +3056,6 @@ OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V.,stock
 OMCL,"Omnicell, Inc.",stock
 OMDA,"Omada Health, Inc.",stock
 OMER,Omeros Corporation,stock
-OMEX,"Odyssey Marine Exploration, Inc.",stock
 OMSE,OMS Energy Technologies Inc.,stock
 OMSW,Ohmyswift Limited,stock
 ON,ON Semiconductor Corporation,stock
@@ -3632,7 +3634,6 @@ ROST,"Ross Stores, Inc.",stock
 RPAY,Repay Holdings Corporation,stock
 RPD,"Rapid7, Inc.",stock
 RPGL,Republic Power Group Limited,stock
-RPID,"Rapid Micro Biosystems, Inc.",stock
 RPRX,Royalty Pharma plc,stock
 RR,Richtech Robotics Inc.,stock
 RRBI,"Red River Bancshares, Inc.",stock
@@ -4088,7 +4089,6 @@ TEXX,Horizon Kinetics Texas ETF,etf
 TFGZ,Thornburg Focus Growth Fund,etf
 TFNS,T. Rowe Price Financials ETF,etf
 TFSL,TFS Financial Corporation,stock
-TGHL,The GrowHub Limited,stock
 TGRZ,China AI Tigers LLM ETF,etf
 TGTX,"TG Therapeutics, Inc.",stock
 TH,Target Hospitality Corp.,stock
@@ -4128,6 +4128,7 @@ TLS,Telos Corporation,stock
 TLSA,Tiziana Life Sciences Ltd,stock
 TLSI,"TriSalus Life Sciences, Inc.",stock
 TLT,iShares 20+ Year Treasury Bond ETF,etf
+TLWR,Talawar Tx Inc.,stock
 TLX,Telix Pharmaceuticals Limited,stock
 TMB,Thornburg Multi Sector Bond ETF,etf
 TMC,TMC the metals company Inc.,stock
@@ -8137,6 +8138,7 @@ JHI,John Hancock Investors Trust,stock
 JHID,John Hancock International High Dividend ETF,etf
 JHLN,John Hancock Global Senior Loan ETF,etf
 JHMB,John Hancock Mortgage-Backed Securities ETF,etf
+JHMC,John Hancock Multi Asset Credit ETF,etf
 JHMD,John Hancock Multifactor Developed International ETF,etf
 JHML,John Hancock Multifactor Large Cap ETF,etf
 JHMM,John Hancock Multifactor Mid Cap ETF,etf
@@ -9709,6 +9711,7 @@ QBSF,AllianzIM U.S. Equity Buffer15 ETF,etf
 QBSV,AllianzIM U.S Equity Buffer5 ETF,etf
 QBTX,Tradr 2X Long QBTS Daily ETF,etf
 QBUL,TrueShares Quarterly Bull Hedge ETF,etf
+QC,Roundhill Quantum Computing ETF,etf
 QCAP,FT Vest Nasdaq-100 Conservative Buffer ETF,etf
 QCJA,FT Vest Nasdaq-100 Conservative Buffer ETF,etf
 QCJL,FT Vest Nasdaq-100 Conservative Buffer ETF,etf
@@ -10560,6 +10563,7 @@ STOX,Horizon Core Equity ETF,etf
 STPZ,PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund,etf
 STRN,SMART Trend 25 ETF,etf
 STRW,"Strawberry Fields REIT, Inc.",stock
+STSY,iShares Systematic Treasury Active ETF,etf
 STT,State Street Corporation,stock
 STUB,"StubHub Holdings, Inc.",stock
 STVN,Stevanato Group S.p.A.,stock
@@ -11407,6 +11411,7 @@ WPAC,White Pearl Acquisition Corp.,stock
 WPC,W. P. Carey Inc. REIT,stock
 WPM,Wheaton Precious Metals Corp,stock
 WPP,WPP plc American Depositary Shares,stock
+WQLC,Wermers Quantitative U.S. Large Cap ETF,etf
 WQTM,WisdomTree Quantum Computing Fund,etf
 WR,Corgi U.S. War Machine ETF,etf
 WRB,W.R. Berkley Corporation,stock
