@@ -17,6 +17,7 @@ AAPG,Ascentage Pharma Group International,stock
 AAPL,Apple Inc.,stock
 AAPU,Direxion Daily AAPL Bull 2X ETF,etf
 AARD,"Aardvark Therapeutics, Inc.",stock
+AASE,Agassi Sports Entertainment Corp.,stock
 AAUB,Alpha Architect US Equity 4 ETF,etf
 AAUD,Alpha Architect US Equity 5 ETF,etf
 AAUS,Alpha Architect US Equity ETF,etf
@@ -432,6 +433,7 @@ AVO,"Mission Produce, Inc.",stock
 AVOS,Avos Global Equities ETF,etf
 AVPT,"AvePoint, Inc.",stock
 AVR,Anteris Technologies Global Corp.,stock
+AVRX,"Avere Therapeutics, Inc.",stock
 AVS,Direxion Daily AVGO Bear 1X ETF,etf
 AVT,"Avnet, Inc.",stock
 AVTX,"Avalo Therapeutics, Inc.",stock
@@ -488,7 +490,6 @@ BBOT,"BridgeBio Oncology Therapeutics, Inc.",stock
 BBSI,"Barrett Business Services, Inc.",stock
 BBTX,"Bambusa Therapeutics, Inc.",stock
 BBUL,GraniteShares 2x Long BB Daily ETF,etf
-BBYY,GraniteShares YieldBOOST BABA ETF,etf
 BCAL,California BanCorp,stock
 BCAX,Bicara Therapeutics Inc.,stock
 BCBP,"BCB Bancorp, Inc. (NJ)",stock
@@ -690,6 +691,7 @@ BSJW,Invesco BulletShares 2032 High Yield Corporate Bond ETF,etf
 BSJX,Invesco BulletShares 2033 High Yield Corporate Bond ETF,etf
 BSJY,Invesco BulletShares 2034 High Yield Corporate Bond ETF,etf
 BSMA,Invesco BulletShares 2036 Municipal Bond ETF,etf
+BSML,BNY Mellon Small Cap ETF,etf
 BSMQ,Invesco BulletShares 2026 Municipal Bond ETF,etf
 BSMR,Invesco BulletShares 2027 Municipal Bond ETF,etf
 BSMS,Invesco BulletShares 2028 Municipal Bond ETF,etf
@@ -1119,7 +1121,6 @@ CWD,CaliberCos Inc.,stock
 CWPD,CWP Premium Dividend ETF,etf
 CWPG,CWP Premium Growth ETF,etf
 CWST,"Casella Waste Systems, Inc.",stock
-CWY,GraniteShares YieldBOOST CRWV ETF,etf
 CXAI,CXApp Inc.,stock
 CXDO,"Crexendo, Inc.",stock
 CXII,Churchill Capital Corp XII,stock
@@ -1228,7 +1229,6 @@ DRH,Diamondrock Hospitality Company,stock
 DRIO,DarioHealth Corp.,stock
 DRIV,Global X Autonomous & Electric Vehicles ETF,etf
 DRK,DarkHorse Technologies Inc.,stock
-DRMA,"Dermata Therapeutics, Inc.",stock
 DRNZ,REX Drone ETF,etf
 DRS,"Leonardo DRS, Inc.",stock
 DRTG,WisdomTree Structured Gold Fund,etf
@@ -1480,10 +1480,10 @@ FBIZ,"First Business Financial Services, Inc.",stock
 FBL,GraniteShares 2x Long META Daily ETF,etf
 FBLA,"FB Bancorp, Inc.",stock
 FBLG,"FibroBiologics, Inc.",stock
+FBLL,Football Manager SPAC Inc.,stock
 FBNC,First Bancorp,stock
 FBOT,Fidelity Disruptive Automation ETF,etf
 FBYD,"Falcon's Beyond Global, Inc.",stock
-FBYY,GraniteShares YieldBOOST META ETF,etf
 FCA,First Trust China AlphaDEX Fund,etf
 FCAL,First Trust California Municipal High income ETF,etf
 FCAP,"First Capital, Inc.",stock
@@ -1559,7 +1559,6 @@ FII,REX FANG & Innovation Growth & Income ETF,etf
 FIMU,Fidelity Intermediate Municipal Income ETF,etf
 FINW,FinWise Bancorp,stock
 FINX,Global X FinTech ETF,etf
-FINY,GraniteShares YieldBOOST Financials ETF,etf
 FIP,FTAI Infrastructure Inc.,stock
 FISI,"Financial Institutions, Inc.",stock
 FISN,"Deep Fission, Inc.",stock
@@ -1567,7 +1566,6 @@ FISV,"Fiserv, Inc.",stock
 FIVE,"Five Below, Inc.",stock
 FIVN,"Five9, Inc.",stock
 FIXD,First Trust Smith Opportunistic Fixed Income ETF,etf
-FIYY,GraniteShares YieldBOOST 20Y Treasuries ETF,etf
 FIZZ,National Beverage Corp.,stock
 FJDI,ARC Group Securities Acquisition I,stock
 FJP,First Trust Japan AlphaDEX Fund,etf
@@ -1597,6 +1595,7 @@ FMBH,"First Mid Bancshares, Inc.",stock
 FMFC,Kandal M Venture Limited,stock
 FMHI,First Trust Municipal High Income ETF,etf
 FMNB,Farmers National Banc Corp.,stock
+FMND,Formind Group Inc.,stock
 FMST,Foremost Clean Energy Ltd.,stock
 FMTM,MarketDesk Focused U.S. Momentum ETF,etf
 FMUB,Fidelity Municipal Bond Opportunities ETF,etf
@@ -1685,7 +1684,6 @@ FTXN,First Trust Nasdaq Oil & Gas ETF,etf
 FTXO,First Trust Nasdaq Bank ETF,etf
 FTXR,First Trust Nasdaq Transportation ETF,etf
 FUFU,BitFuFu Inc.,stock
-FULC,"Fulcrum Therapeutics, Inc.",stock
 FULT,Fulton Financial Corporation,stock
 FUNC,First United Corporation,stock
 FUND,"Sprott Focus Trust, Inc.",stock
@@ -1964,7 +1962,6 @@ HLTH,Tema Healthcare AI ETF,etf
 HLXC,Helix Acquisition Corp. III,stock
 HMH,HMH Holding Inc.,stock
 HMR,Heidmar Maritime Holdings Corp.,stock
-HMYY,GraniteShares YieldBoost HIMS ETF,etf
 HNDL,Strategy Shares Nasdaq 7HANDL Index ETF,etf
 HNNA,"Hennessy Advisors, Inc.",stock
 HNRG,Hallador Energy Company,stock
@@ -1987,7 +1984,6 @@ HPAI,Helport AI Limited,stock
 HPK,"HighPeak Energy, Inc.",stock
 HQ,Horizon Quantum Holdings Ltd.,stock
 HQDG,Raub Brock Dividend Growth ETF,etf
-HQGO,Hartford US Quality Growth ETF,etf
 HQI,"HireQuest, Inc.",stock
 HQY,"HealthEquity, Inc.",stock
 HRMY,"Harmony Biosciences Holdings, Inc.",stock
@@ -2769,7 +2765,6 @@ MTRI,"Mentari Therapeutics, Inc.",stock
 MTRX,Matrix Service Company,stock
 MTSI,"MACOM Technology Solutions Holdings, Inc.",stock
 MTVA,MetaVia Inc.,stock
-MTYY,GraniteShares YieldBOOST MSTR ETF,etf
 MU,"Micron Technology, Inc.",stock
 MUD,Direxion Daily MU Bear 1X ETF,etf
 MULL,GraniteShares 2x Long MU Daily ETF,etf
@@ -3006,7 +3001,6 @@ NXPI,NXP Semiconductors N.V.,stock
 NXPL,NextPlat Corp,stock
 NXST,"Nexstar Media Group, Inc.",stock
 NXT,Nextpower Inc.,stock
-NXTC,"NextCure, Inc.",stock
 NXTG,First Trust Indxx NextG ETF,etf
 NXTS,Nexentis Technologies Inc.,stock
 NXTT,Next Technology Holding Inc.,stock
@@ -3673,7 +3667,6 @@ RXRX,"Recursion Pharmaceuticals, Inc.",stock
 RXST,"RxSight, Inc.",stock
 RXT,"Rackspace Technology, Inc.",stock
 RYAAY,Ryanair Holdings plc,stock
-RYET,Ruanyun Edai Technology Inc.,stock
 RYM,"RYTHM, Inc.",stock
 RYOJ,"rYojbaba Co., Ltd.",stock
 RYTM,"Rhythm Pharmaceuticals, Inc.",stock
@@ -3840,6 +3833,7 @@ SLQD,iShares 0-5 Year Investment Grade Corporate Bond ETF,etf
 SLRC,SLR Investment Corp.,stock
 SLS,"SELLAS Life Sciences Group, Inc.",stock
 SLSN,"Solesence, Inc.",stock
+SLTE,"Slate Medicines, Inc.",stock
 SLVO,"ETRACS Silver Shares Covered Call ETNs due April 21, 2033",etf
 SLVR,Sprott Silver Miners & Physical Silver ETF,etf
 SLXN,Silexion Therapeutics Corp,stock
@@ -4081,7 +4075,6 @@ TDWD,Tailwind 2.0 Acquisition Corp.,stock
 TEAD,Teads Holding Co.,stock
 TEAM,Atlassian Corporation,stock
 TECX,"Tectonic Therapeutic, Inc.",stock
-TECY,GraniteShares YieldBOOST Technology ETF,etf
 TEKX,State Street Galaxy Transformative Tech Accelerators ETF,etf
 TEKY,Lazard Next Gen Technologies ETF,etf
 TELA,"TELA Bio, Inc.",stock
@@ -4150,7 +4143,6 @@ TMS,Teamshares Inc.,stock
 TMSF,T. Rowe Price Multi-Sector Income ETF,etf
 TMTS,Spartacus Acquisition Corp. II,stock
 TMUS,"T-Mobile US, Inc.",stock
-TMYY,GraniteShares YieldBOOST TSM ETF,etf
 TNDM,"Tandem Diabetes Care, Inc.",stock
 TNGX,"Tango Therapeutics, Inc.",stock
 TNMG,TNL Mediagene,stock
@@ -4560,6 +4552,7 @@ WLTH,Wealthfront Corporation,stock
 WMG,Warner Music Group Corp.,stock
 WMT,Walmart Inc.,stock
 WNEB,"Western New England Bancorp, Inc.",stock
+WNTN,Winton Managed Futures ETF,etf
 WNW,Meiwu Technology Company Limited,stock
 WOK,WORK Medical Technology Group LTD,stock
 WOOD,iShares Global Timber & Forestry ETF,etf
@@ -4620,7 +4613,6 @@ XEL,Xcel Energy Inc.,stock
 XELB,"Xcel Brands, Inc",stock
 XENE,Xenon Pharmaceuticals Inc.,stock
 XERS,"Xeris Biopharma Holdings, Inc.",stock
-XEY,GraniteShares YieldBOOST Ether ETF,etf
 XFOR,"X4 Pharmaceuticals, Inc.",stock
 XGN,Exagen Inc.,stock
 XGPU,"Reliance Global Group, Inc.",stock
@@ -4666,8 +4658,6 @@ XYZG,Leverage Shares 2X Long XYZ Daily ETF,etf
 YAAS,Youxin Technology Ltd,stock
 YARW,"Yarrow Bioscience, Inc.",stock
 YB,Yuanbao Inc.,stock
-YBST,GraniteShares YieldBoost Single Stock Universe ETF,etf
-YBTY,GraniteShares YieldBoost TopYielders ETF,etf
 YDDL,One and One Green Technologies. INC,stock
 YDES,YD Bio Limited,stock
 YDKG,Yueda Digital Holding,stock
@@ -5069,7 +5059,6 @@ ARES,Ares Management Corporation,stock
 ARGT,Global X MSCI Argentina ETF,etf
 ARIA,ARIA Opportunities ETF,etf
 ARIS,Aris Mining Corporation,stock
-ARKB,ARK 21Shares Bitcoin ETF,etf
 ARKD,ARK DIET Q1 Buffer ETF,etf
 ARKE,ARK DIET Q3 Buffer ETF,etf
 ARKF,ARK Blockchain & Fintech Innovation ETF,etf
@@ -5408,6 +5397,7 @@ BHYB,Xtrackers USD High Yield BB-B ex Financials ETF,etf
 BHYP,Common Shares of Beneficial Interest of Bitwise Hyperliquid ETF,etf
 BIBL,Inspire 100 ETF,etf
 BIDD,iShares International Dividend Active ETF,etf
+BIEQ,BNY Mellon Active International Equity ETF,etf
 BIGY,YieldMax Target 12 Big 50 Option Income ETF,etf
 BIII,Black Spade Acquisition III Co,stock
 BIL,State Street SPDR Bloomberg 1-3 Month T-Bill ETF,etf
@@ -7223,6 +7213,7 @@ GAPR,FT Vest U.S. Equity Moderate Buffer ETF,etf
 GARA,Guinness Atkinson Real Assets Income ETF,etf
 GARP,iShares MSCI USA Quality GARP ETF,etf
 GASZ,Corgi Natural Gas Power & Turbines ETF,etf
+GATR,Gator Capital Long/Short ETF,etf
 GATX,GATX Corporation,stock
 GAU,Galiano Gold Inc.,stock
 GAUG,FT Vest U.S. Equity Moderate Buffer ETF,etf
@@ -8085,7 +8076,6 @@ J,Jacobs Solutions Inc.,stock
 JA,Janus Henderson AA-A CLO ETF,etf
 JAAA,Janus Henderson AAA CLO ETF,etf
 JABS,Janus Henderson Asset-Backed Securities ETF,etf
-JACS,Jackson Acquisition Company II,stock
 JADB,Aptus January Deep Buffer ETF,etf
 JADE,JPMorgan Active Developing Markets Equity ETF,etf
 JAGU,Jaguar Uranium Corp.,stock
@@ -8103,6 +8093,7 @@ JANU,AllianzIM U.S. Equity Buffer15 Uncapped Jan ETF,etf
 JANW,AllianzIM U.S. Large Cap Buffer20 Jan ETF,etf
 JANZ,TrueShares Structured Outcome (January) ETF,etf
 JAVA,JPMorgan Active Value ETF,etf
+JBAI,Bitwise Janus Henderson AI Infrastructure Credit ETF,etf
 JBBB,Janus Henderson B-BBB CLO ETF,etf
 JBGS,JBG SMITH Properties,stock
 JBI,"Janus International Group, Inc.",stock
@@ -8629,7 +8620,6 @@ MCB,Metropolitan Bank Holding Corp.,stock
 MCD,McDonald's Corporation,stock
 MCH,Matthews China Active ETF,etf
 MCHG,Leverage Shares 2X Long MCHP Daily ETF,etf
-MCHU,Tradr 2X Long MCHP Daily ETF,etf
 MCI,Barings Corporate Investors,stock
 MCK,McKesson Corporation,stock
 MCN,XAI Madison Equity Premium Income Fund,stock
@@ -8819,7 +8809,6 @@ MPV,Barings Participation Investors,stock
 MPWC,Corgi MPWR 2x Daily ETF,etf
 MPWX,Tradr 2X Long MPWR Daily ETF,etf
 MQY,"Blackrock MuniYield Quality Fund, Inc.",stock
-MRAX,Tradr 2X Long MRAM Daily ETF,etf
 MRCP,PGIM S&P 500 Buffer 12 ETF,etf
 MRGR,ProShares Merger ETF,etf
 MRK,"Merck & Company, Inc. Common Stock (new)",stock
@@ -9255,7 +9244,6 @@ OGE,OGE Energy Corp,stock
 OGEN,Oragenics Inc.,stock
 OGG,Osisko Gold Group Inc.,stock
 OGIG,ALPS O'Shares Global Internet Giants ETF,etf
-OGN,Organon & Co.,stock
 OGS,"ONE Gas, Inc.",stock
 OGSP,Obra High Grade Structured Products ETF,etf
 OHI,"Omega Healthcare Investors, Inc.",stock
@@ -10560,7 +10548,6 @@ STC,Stewart Information Services Corporation,stock
 STCE,Schwab Crypto Thematic Natural Language Processing ETF,etf
 STDN,"Standard Nuclear, Inc.",stock
 STE,STERIS plc (Ireland),stock
-STEM,"Stem, Inc.",stock
 STEN,iShares Large Cap 10% Target Buffer Sep ETF,etf
 STEW,"SRH Total Return Fund, Inc.",stock
 STG,"Sunlands Technology Group American Depositary Shares, representing",stock
@@ -10635,7 +10622,7 @@ SZK,ProShares UltraShort Consumer Staples,etf
 T,AT&T Inc.,stock
 TABD,Transamerica Bond Active ETF,etf
 TAC,TransAlta Corporation,stock
-TACK,Fairlead Tactical Sector ETF,etf
+TACK,Amplify Fairlead Tactical Sector ETF,etf
 TACN,T. Rowe Price Active Core International Equity ETF,etf
 TACU,T. Rowe Price Active Core U.S. Equity ETF,etf
 TAFI,AB Tax-Aware Short Duration Municipal ETF,etf
@@ -10663,6 +10650,7 @@ TBFC,The Brinsmere Fund  Conservative ETF,etf
 TBFG,The Brinsmere Fund Growth ETF,etf
 TBG,TBG Dividend Focus ETF,etf
 TBI,"TrueBlue, Inc.",stock
+TBIT,21shares Bitcoin ETF,etf
 TBJL,Innovator 20  Year Treasury Bond 9 Buffer ETF,etf
 TBLL,Invesco Short Term Treasury ETF,etf
 TBLU,Tortoise Global Water ETF,etf
@@ -11049,7 +11037,6 @@ UMAL,Defiance Daily Target 2X Long UMAC ETF,etf
 UMAR,Innovator U.S. Equity Ultra Buffer ETF,etf
 UMAY,Innovator U.S. Equity Ultra Buffer ETF,etf
 UMC,United Microelectronics Corporation (NEW),stock
-UMCU,Tradr 2X Long UMC Daily ETF,etf
 UMCX,Corgi UMC 2x Daily ETF,etf
 UMDD,UltraPro MidCap400,etf
 UMH,"UMH Properties, Inc.",stock
@@ -11249,7 +11236,6 @@ VLT,Invesco High Income Trust II,stock
 VLTO,Veralto Corp,stock
 VLU,State Street SPDR S&P 1500 Value Tilt ETF,etf
 VLUE,iShares MSCI USA Value Factor ETF,etf
-VMAX,Hartford US Value ETF,etf
 VMC,Vulcan Materials Company (Holding Company),stock
 VMI,"Valmont Industries, Inc.",stock
 VMO,Invesco Municipal Opportunity Trust,stock
