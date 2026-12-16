@@ -2066,7 +2066,6 @@ IBIT,iShares Bitcoin Trust ETF,etf
 IBKR,"Interactive Brokers Group, Inc.",stock
 IBOT,VanEck Robotics ETF,etf
 IBRX,"ImmunityBio, Inc.",stock
-IBTG,iShares iBonds Dec 2026 Term Treasury ETF,etf
 IBTH,iShares iBonds Dec 2027 Term Treasury ETF,etf
 IBTI,iShares iBonds Dec 2028 Term Treasury ETF,etf
 IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,etf
@@ -2374,7 +2373,6 @@ KOSS,Koss Corporation,stock
 KPLT,"Katapult Holdings, Inc.",stock
 KPRX,"Kiora Pharmaceuticals, Inc.",stock
 KQQQ,Kurv Technology Titans Select ETF,etf
-KRAQ,KRAKacquisition Corp,stock
 KRKR,36Kr Holdings Inc.,stock
 KRMD,"KORU Medical Systems, Inc.",stock
 KRNT,Kornit Digital Ltd.,stock
@@ -2941,6 +2939,7 @@ NSSC,"NAPCO Security Technologies, Inc.",stock
 NSYS,Nortech Systems Incorporated,stock
 NTAL,GraniteShares 2x Long NTAP Daily ETF,etf
 NTAP,"NetApp, Inc.",stock
+NTAQ,KRAKacquisition Corp,stock
 NTCL,NETCLASS TECHNOLOGY INC,stock
 NTCR,Nuveen Technology & Infrastructure Credit ETF,etf
 NTCT,"NetScout Systems, Inc.",stock
@@ -6296,6 +6295,7 @@ DHSB,Day Hagan Smart Buffer ETF,etf
 DHT,"DHT Holdings, Inc.",stock
 DHX,"DHI Group, Inc.",stock
 DHY,UBS Asset Management High Yield Credit Fund,stock
+DI,Corgi Bloomberg 500 Dividend ETF,etf
 DIA,State Street SPDR Dow Jones Industrial Average ETF Trust,etf
 DIAL,Columbia Diversified Fixed Income Allocation ETF,etf
 DICE,Tema Trading & Prediction Markets ETF,etf
@@ -6679,6 +6679,7 @@ EQNR,Equinor ASA,stock
 EQS,"Equus Total Return, Inc.",stock
 EQT,EQT Corporation,stock
 EQTY,Kovitz Core Equity ETF,etf
+EQW,Corgi Bloomberg 500 Equal Weight ETF,etf
 EQWL,Invesco S&P 100 Equal Weight ETF,etf
 EQX,Equinox Gold Corp.,stock
 ERC,Allspring Multi-Sector Income Fund,stock
@@ -6961,7 +6962,10 @@ FISR,State Street Fixed Income Sector Rotation ETF,etf
 FITB,Fifth Third Bancorp,stock
 FITE,State Street SPDR S&P Kensho Future Security ETF,etf
 FITZ,Fitz-Gerald Must Have Portfolio ETF,etf
+FIV,Corgi Bloomberg 500 ETF,etf
 FIVA,Fidelity International Value Factor ETF,etf
+FIVG,Corgi Bloomberg 500 Growth ETF,etf
+FIVV,Corgi Bloomberg 500 Value ETF,etf
 FIW,First Trust Water ETF,etf
 FIX,"Comfort Systems USA, Inc.",stock
 FIXP,FolioBeyond Enhanced Fixed Income Premium ETF,etf
@@ -7728,7 +7732,6 @@ IAUX,i-80 Gold Corp.,stock
 IBCA,iShares iBonds Dec 2035 Term Corporate ETF,etf
 IBCB,iShares iBonds Dec 2036 Term Corporate ETF,etf
 IBD,Inspire Corporate Bond ETF,etf
-IBDR,iShares iBonds Dec 2026 Term Corporate ETF,etf
 IBDS,iShares iBonds Dec 2027 Term Corporate ETF,etf
 IBDT,iShares iBonds Dec 2028 Term Corporate ETF,etf
 IBDU,iShares iBonds Dec 2029 Term Corporate ETF,etf
@@ -7738,7 +7741,6 @@ IBDX,iShares iBonds Dec 2032 Term Corporate ETF,etf
 IBDY,iShares iBonds Dec 2033 Term Corporate ETF,etf
 IBDZ,iShares iBonds Dec 2034 Term Corporate ETF,etf
 IBFR,Innovator International Developed Managed 10 Buffer ETF,etf
-IBHF,iShares iBonds 2026 Term High Yield and Income ETF,etf
 IBHG,iShares iBonds 2027 Term High Yield and Income ETF,etf
 IBHH,iShares iBonds 2028 Term High Yield and Income ETF,etf
 IBHI,iShares iBonds 2029 Term High Yield and Income ETF,etf
@@ -7983,6 +7985,7 @@ ISCF,iShares International Small-Cap Equity Factor ETF,etf
 ISCG,iShares Morningstar Small-Cap Growth ETF,etf
 ISCV,iShares Morningstar Small-Cap Value ETF,etf
 ISD,"PGIM High Yield Bond Fund, Inc.",stock
+ISEM,IncomeQ Semiconductor Premium Income ETF,etf
 ISEP,Innovator International Developed Power Buffer ETF  September,etf
 ISMD,Inspire Small/Mid Cap ETF,etf
 ISMF,iShares Managed Futures Active ETF,etf
@@ -8269,6 +8272,7 @@ KDEC,Innovator U.S. Small Cap Power Buffer ETF,etf
 KDEF,PLUS Korea Defense Industry Index ETF,etf
 KDRN,Kingsbarn Tactical Bond ETF,etf
 KDVD,Keeley Dividend ETF,etf
+KEI,Kayne Energy Equity ETF,etf
 KEMQ,KraneShares Public-Private Emerging Markets Internet and Technology ETF,etf
 KEMX,KraneShares MSCI Emerging Markets ex China Index ETF,etf
 KEN,Kenon Holdings Ltd.,stock
@@ -8285,6 +8289,7 @@ KFRC,"Kforce, Inc.",stock
 KFY,Korn Ferry,stock
 KGC,Kinross Gold Corporation,stock
 KGLD,Kurv Gold Enhanced Income ETF,etf
+KGRD,Kayne Power Equity ETF,etf
 KGRN,KraneShares MSCI China Clean Technology Index ETF,etf
 KGS,"Kodiak Gas Services, Inc.",stock
 KHC,The Kraft Heinz Company,stock
@@ -8476,6 +8481,7 @@ LNG,"Cheniere Energy, Inc.",stock
 LNGX,Global X U.S. Natural Gas ETF,etf
 LNN,Lindsay Corporation,stock
 LNOK,Defiance Daily Target 2X Long NOK ETF,etf
+LO,Corgi Bloomberg U.S. Low Volatility ETF,etf
 LOAR,Loar Holdings Inc.,stock
 LOB,"Live Oak Bancshares, Inc.",stock
 LOCL,Local Bounti Corporation,stock
@@ -8616,6 +8622,7 @@ MBSD,Northern Trust Disciplined Duration MBS ETF,etf
 MBSF,Regan Floating Rate MBS ETF,etf
 MBSX,Regan Fixed Rate MBS ETF,etf
 MC,Moelis & Company,stock
+MCA,Corgi Bloomberg U.S. Mid Cap ETF,etf
 MCB,Metropolitan Bank Holding Corp.,stock
 MCD,McDonald's Corporation,stock
 MCH,Matthews China Active ETF,etf
@@ -8787,6 +8794,7 @@ MOG-A,Moog Inc.,stock
 MOG-B,Moog Inc.,stock
 MOGU,MOGU Inc. American Depositary Shares (each  representing 25,stock
 MOH,Molina Healthcare Inc,stock
+MOME,Corgi Bloomberg U.S. Momentum ETF,etf
 MOO,VanEck Agribusiness ETF,etf
 MORT,VanEck Mortgage REIT Income ETF,etf
 MOS,Mosaic Company (The),stock
@@ -8890,6 +8898,7 @@ MUFG,"Mitsubishi UFJ Financial Group, Inc.",stock
 MUG,Leverage Shares 2X Long MU Daily ETF,etf
 MUIB,Direxion MU Defined Income Boost ETF,etf
 MUJ,"Blackrock MuniHoldings New Jersey Quality Fund, Inc.",stock
+MUL,Corgi Bloomberg U.S. Multifactor ETF,etf
 MUNA,Northern Trust 2030 Tax-Exempt Distributing Ladder ETF,etf
 MUNB,Northern Trust 2035 Tax-Exempt Distributing Ladder ETF,etf
 MUNC,Northern Trust 2045 Tax-Exempt Distributing Ladder ETF,etf
@@ -9286,6 +9295,7 @@ ONTO,Onto Innovation Inc.,stock
 ONTX,Corgi ONTO 2x Daily ETF,etf
 ONX,Tradr 2X Long ON Daily ETF,etf
 OOMA,"Ooma, Inc.",stock
+OOOO,Corgi Bloomberg 3000 ETF,etf
 OOSP,Obra Opportunistic Structured Products ETF,etf
 OPER,ETF ClearShares Ultra-Short Maturity ETF,etf
 OPEX,Tradr 2X Long OPEN Daily ETF,etf
@@ -9789,6 +9799,7 @@ QTOC,Innovator Growth Accelerated Plus ETF,etf
 QTPI,North Square RCIM Tax-Advantaged Preferred and Income Securities ETF,etf
 QTUP,Defiance Long Pure Quantum ETF,etf
 QTWO,"Q2 Holdings, Inc.",stock
+QU,Corgi Bloomberg U.S. Quality ETF,etf
 QUA,Corgi QBTS 2x Daily ETF,etf
 QUAD,"Quad Graphics, Inc",stock
 QUAL,iShares MSCI USA Quality Factor ETF,etf
@@ -10217,6 +10228,7 @@ SGDJ,Sprott Junior Gold Miners ETF,etf
 SGDM,Sprott Gold Miners ETF,etf
 SGHC,Super Group (SGHC) Limited,stock
 SGI,Somnigroup International Inc.,stock
+SGIV,Significance Capital Enhanced Alpha ETF,etf
 SGLC,SGI U.S. Large Cap Core ETF,etf
 SGOL,abrdn Physical Gold Shares ETF,etf
 SGOV,iShares 0-3 Month Treasury Bond ETF,etf
@@ -10838,6 +10850,7 @@ TOLL,Tema Monopolies and Oligopolies ETF,etf
 TOLZ,ProShares DJ Brookfield Global Infrastructure ETF,etf
 TONT,Graf Global Corp.,stock
 TOON,"Kartoon Studios, Inc.",stock
+TOOO,Corgi Bloomberg 2000 ETF,etf
 TOPC,iShares S&P 500 3% Capped ETF,etf
 TOPP,Toppoint Holdings Inc.,stock
 TOPS,"TOP Ships, Inc.",stock
@@ -11448,6 +11461,7 @@ WTV,WisdomTree U.S. Value Fund,etf
 WU,Western Union Company (The),stock
 WUGI,AXS Esoterica NextG Economy ETF,etf
 WULX,Tradr 2X Long WULF Daily ETF,etf
+WUN,Corgi Bloomberg U.S. 100 ETF,etf
 WWJD,Inspire International ETF,etf
 WWR,"Westwater Resources, Inc.",stock
 WWW,"Wolverine World Wide, Inc.",stock
