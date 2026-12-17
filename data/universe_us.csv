@@ -666,7 +666,6 @@ BRZE,"Braze, Inc.",stock
 BSAA,BEST SPAC I Acquisition Corp.,stock
 BSBK,Bogota Financial Corp.,stock
 BSCA,Invesco BulletShares 2036 Corporate Bond ETF,etf
-BSCQ,Invesco BulletShares 2026 Corporate Bond ETF,etf
 BSCR,Invesco BulletShares 2027 Corporate Bond ETF,etf
 BSCS,Invesco BulletShares 2028 Corporate Bond ETF,etf
 BSCT,Invesco BulletShares 2029 Corporate Bond ETF,etf
@@ -681,7 +680,6 @@ BSET,"Bassett Furniture Industries, Incorporated",stock
 BSGR,Invesco BulletShares 2027 Treasury Bond ETF,etf
 BSGT,Invesco BulletShares 2029 Treasury Bond ETF,etf
 BSIN,Big Sky Industrial Inc.,stock
-BSJQ,Invesco BulletShares 2026 High Yield Corporate Bond ETF,etf
 BSJR,Invesco BulletShares 2027 High Yield Corporate Bond ETF,etf
 BSJS,Invesco BulletShares 2028 High Yield Corporate Bond ETF,etf
 BSJT,Invesco BulletShares 2029 High Yield Corporate Bond ETF,etf
@@ -692,7 +690,6 @@ BSJX,Invesco BulletShares 2033 High Yield Corporate Bond ETF,etf
 BSJY,Invesco BulletShares 2034 High Yield Corporate Bond ETF,etf
 BSMA,Invesco BulletShares 2036 Municipal Bond ETF,etf
 BSML,BNY Mellon Small Cap ETF,etf
-BSMQ,Invesco BulletShares 2026 Municipal Bond ETF,etf
 BSMR,Invesco BulletShares 2027 Municipal Bond ETF,etf
 BSMS,Invesco BulletShares 2028 Municipal Bond ETF,etf
 BSMT,Invesco BulletShares 2029 Municipal Bond ETF,etf
@@ -2477,6 +2474,7 @@ LINE,"Lineage, Inc.",stock
 LINK,"Interlink Electronics, Inc.",stock
 LINT,Direxion Daily INTC Bull 2X ETF,etf
 LIQT,"LiqTech International, Inc.",stock
+LIS,LIS Technologies Inc.,stock
 LITE,Lumentum Holdings Inc.,stock
 LITP,Sprott Lithium Miners ETF,etf
 LITS,"Lite Strategy, Inc.",stock
@@ -4734,6 +4732,7 @@ AAAD,PGIM AAA CLO Aggregate Duration ETF,etf
 AAAU,Goldman Sachs Physical Gold ETF Shares,etf
 AAC,Ares Acquisition Corporation III,stock
 AADX,"Applied Aerospace & Defense, Inc.",stock
+AAIB,Direxion AAPL Defined Income Boost ETF,etf
 AAMI,Acadian Asset Management Inc.,stock
 AAOG,Leverage Shares 2X Long AAOI Daily ETF,etf
 AAOX,Tradr 2X Long AAOI Daily ETF,etf
@@ -4958,6 +4957,7 @@ AME,"AMETEK, Inc.",stock
 AMG,"Affiliated Managers Group, Inc.",stock
 AMH,American Homes 4 Rent,stock
 AMHI,American Beacon Aberdeen Municipal High Income ETF,etf
+AMIB,Direxion AMZN Defined Income Boost ETF,etf
 AMJB,Alerian MLP Index ETN,etf
 AMKL,Defiance Daily Target 2X Long AMKR ETF,etf
 AMKX,Corgi AMKR 2x Daily ETF,etf
@@ -5219,7 +5219,6 @@ BAB,Invesco Taxable Municipal Bond ETF,etf
 BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,stock
 BABC,Corgi BABA 2x Daily ETF,etf
 BABO,YieldMax BABA Option Income Strategy ETF,etf
-BABW,Roundhill BABA WeeklyPay ETF,etf
 BAC,Bank of America Corporation,stock
 BAGX,EA Bridgeway Aggressive Investors ETF,etf
 BAGY,Amplify Bitcoin Max Income Covered Call ETF,etf
@@ -5340,6 +5339,7 @@ BEMD,BNY Mellon Emerging Markets Debt ETF,etf
 BEN,"Franklin Templeton, Inc.",stock
 BENJ,Horizon Landmark ETF,etf
 BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,stock
+BERK,VistaShares Berkshire Select ETF,etf
 BERZ,MicroSectors FANG & Innovation -3x Inverse Leveraged ETN,etf
 BESF,Bastion Energy ETF,etf
 BESS,Bimergen Energy Corporation,stock
@@ -5546,7 +5546,6 @@ BRK-A,Berkshire Hathaway Inc.,stock
 BRK-B,Berkshire Hathaway Inc. New,stock
 BRKC,YieldMax BRK.B Option Income Strategy ETF,etf
 BRKL,Corgi BRKB 2x Daily ETF,etf
-BRKW,Roundhill BRKB WeeklyPay ETF,etf
 BRLN,iShares Floating Rate Loan Active ETF,etf
 BRN,"Barnwell Industries, Inc.",stock
 BRO,"Brown & Brown, Inc.",stock
@@ -5658,7 +5657,6 @@ C,"Citigroup, Inc.",stock
 CAAA,First Trust AAA CMBS ETF,etf
 CAAP,Corporacion America Airports SA,stock
 CABO,"Cable One, Inc.",stock
-CABZ,"Roundhill Robotaxi, Autonomous Vehicles & Technology ETF",etf
 CACI,"CACI International, Inc.",stock
 CAF,Morgan Stanley China A Share Fund Inc.,stock
 CAFX,Congress Intermediate Bond ETF,etf
@@ -5883,7 +5881,7 @@ CMCL,Caledonia Mining Corporation Plc,stock
 CMCM,"Cheetah Mobile Inc. American Depositary Shares, each representing fifty (50)",stock
 CMDB,Costamare Bulkers Holdings Limited,stock
 CMDT,PIMCO Commodity and Bond Strategy Active Exchange-Traded Fund,etf
-CMDY,iShares Bloomberg Roll Select Commodity Strategy ETF,etf
+CMDY,iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF,etf
 CMF,iShares California Muni Bond ETF,etf
 CMG,"Chipotle Mexican Grill, Inc.",stock
 CMI,Cummins Inc.,stock
@@ -5947,7 +5945,6 @@ CORD,T-REX 2X Inverse CRWV Daily Target ETF,etf
 CORN,Teucrium Corn Fund ETV,etf
 CORP,PIMCO Investment Grade Corporate Bond Exchange-Traded Fund,etf
 COSO,"CoastalSouth Bancshares, Inc.",stock
-COSW,Roundhill COST WeeklyPay ETF,etf
 COTY,Coty Inc.,stock
 COUR,"Coursera, Inc.",stock
 COWZ,Pacer US Cash Cows 100 ETF,etf
@@ -7200,6 +7197,7 @@ FXU,First Trust Utilities AlphaDEX Fund,etf
 FXY,Invesco CurrencyShares Japanese Yen Trust,etf
 FXZ,First Trust Materials AlphaDEX Fund,etf
 FYEE,Fidelity Yield Enhanced Equity ETF,etf
+FYEG,Fidelity Yield Enhanced Gold ETF,etf
 FYLD,Cambria Foreign Shareholder Yield ETF,etf
 G,Genpact Limited,stock
 GAA,Cambria Global Asset Allocation ETF,etf
@@ -7334,7 +7332,6 @@ GLDG,GoldMining Inc.,stock
 GLDM,SPDR Gold MiniShares Trust,etf
 GLDN,Nicholas Gold Income ETF,etf
 GLDU,3x Gold ETF,etf
-GLDW,Roundhill Gold WeeklyPay ETF,etf
 GLED,GalaxyEdge Acquisition Corporation,stock
 GLIN,VanEck India Growth Leaders ETF,etf
 GLIX,Lazard Listed Infrastructure ETF,etf
@@ -7545,7 +7542,6 @@ HDB,HDFC Bank Limited,stock
 HDEF,Xtrackers MSCI EAFE High Dividend Yield Equity ETF,etf
 HDG,ProShares Hedge Replication ETF,etf
 HDGE,Ranger Equity Bear Bear ETF,etf
-HDLB,"ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B due September 30, 2044",etf
 HDMV,First Trust Horizon Managed Volatility Developed International ETF,etf
 HDUS,Hartford Disciplined US Equity ETF,etf
 HDV,iShares Core High Dividend ETF,etf
@@ -8115,12 +8111,14 @@ JDIV,JPMorgan Dividend Leaders ETF,etf
 JDST,Direxion Daily Junior Gold Miners Index Bear 2X ETF,etf
 JDVI,John Hancock Disciplined Value International Select ETF,etf
 JDVL,John Hancock Disciplined Value Select ETF,etf
+JDVM,John Hancock Disciplined Value Mid Cap Select ETF,etf
 JEDI,Defiance Drone and Modern Warfare ETF,etf
 JEF,Jefferies Financial Group Inc.,stock
 JELD,"JELD-WEN Holding, Inc.",stock
 JELH,Janus Henderson Equity Linked High Income ETF,etf
 JELM,Janus Henderson Equity Linked Moderate Income ETF,etf
 JEMB,Janus Henderson Emerging Markets Debt Hard Currency ETF,etf
+JEMP,JOHCM Emerging Markets ETF,etf
 JENA,Jena Acquisition Corporation II,stock
 JEPI,JPMorgan Equity Premium Income ETF,etf
 JETD,MAX Airlines -3X Inverse Leveraged ETNs,etf
@@ -8187,6 +8185,7 @@ JOBY,"Joby Aviation, Inc.",stock
 JOE,St. Joe Company (The),stock
 JOET,Virtus NYSE Terranova U.S. Quality Momentum ETF,etf
 JOF,Japan Smaller Capitalization Fund Inc,stock
+JOHI,JOHCM International Opportunities ETF,etf
 JOJO,ATAC Credit Rotation ETF,etf
 JOUL,Corgi High Voltage Grid Equipment ETF,etf
 JPAN,Matthews Japan Active ETF,etf
@@ -8573,7 +8572,6 @@ MAA,"Mid-America Apartment Communities, Inc.",stock
 MAC,Macerich Company (The),stock
 MADE,iShares U.S. Manufacturing ETF,etf
 MAGA,Truth Social America First ETF,etf
-MAGC,Roundhill China Magnificent Seven ETF,etf
 MAGG,Madison Aggregate Bond ETF,etf
 MAGN,Magnera Corporation,stock
 MAGP,Roundhill Magnificent Seven Plus ETF,etf
@@ -8846,6 +8844,7 @@ MSGE,Madison Square Garden Entertainment Corp.,stock
 MSGK,MSG Knickerbockers Corp.,stock
 MSGR,MSG Rangers Corp.,stock
 MSI,"Motorola Solutions, Inc.",stock
+MSIB,Direxion MSFT Defined Income Boost ETF,etf
 MSIF,"MSC Income Fund, Inc.",stock
 MSIX,Corgi MSI 2x Daily ETF,etf
 MSLC,Morgan Stanley Pathway Large Cap Equity ETF,etf
@@ -8879,6 +8878,7 @@ MTDR,Matador Resources Company,stock
 MTG,MGIC Investment Corporation,stock
 MTGP,WisdomTree Mortgage Plus Bond Fund,etf
 MTH,Meritage Homes Corporation,stock
+MTLX,Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF,etf
 MTN,"Vail Resorts, Inc.",stock
 MTNB,"Matinas Biopharma Holdings, Inc.",stock
 MTNE,CH4 Natural Solutions Corporation,stock
@@ -9000,7 +9000,6 @@ NEHI,NEOS Ethereum High Income ETF,etf
 NELS,Nelson Select ETF,etf
 NEM,Newmont Corporation,stock
 NEMD,Neuberger Emerging Markets Debt Hard Currency ETF,etf
-NERD,Roundhill Video Games ETF,etf
 NET,"Cloudflare, Inc.",stock
 NETL,Colterpoint Net Lease Real Estate ETF,etf
 NEU,NewMarket Corp,stock
@@ -9013,7 +9012,6 @@ NFJ,"Virtus Dividend, Interest & Premium Strategy Fund",stock
 NFLP,Kurv Yield Premium Strategy Netflix (NFLX) ETF,etf
 NFLT,Virtus Newfleet Multi-Sector Bond ETF,etf
 NFLU,T-Rex 2X Long NFLX Daily Target ETF,etf
-NFLW,Roundhill NFLX WeeklyPay ETF,etf
 NFLY,YieldMax NFLX Option Income Strategy ETF,etf
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,etf
 NFX,Corgi NFLX 2x Daily ETF,etf
@@ -10352,7 +10350,6 @@ SMDV,ProShares Russell 2000 Dividend Growers ETF,etf
 SMDX,Intech S&P Small-Mid Cap Diversified Alpha ETF,etf
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),stock
 SMG,Scotts Miracle-Gro Company (The),stock
-SMHB,ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B,stock
 SMHD,MicroSectors -3x Short Semiconductor ETNs,etf
 SMHI,SEACOR Marine Holdings Inc.,stock
 SMHU,MicroSectors 3x Long Semiconductor ETNs,etf
@@ -10629,7 +10626,7 @@ SYK,Stryker Corporation,stock
 SYLD,Cambria Shareholder Yield ETF,etf
 SYNX,Silynxcom Ltd.,stock
 SYSB,iShares Systematic Bond ETF,etf
-SYY,Sysco Corporation,stock
+SYY,Sysco Holdings Corporation,stock
 SZK,ProShares UltraShort Consumer Staples,etf
 T,AT&T Inc.,stock
 TABD,Transamerica Bond Active ETF,etf
@@ -10643,6 +10640,7 @@ TAFM,AB Tax-Aware Intermediate Municipal ETF,etf
 TAGG,T. Rowe Price QM U.S. Bond ETF,etf
 TAGS,Teucrium Agricultural Fund ETV,etf
 TAIL,Cambria Tail Risk ETF,etf
+TAIV,Transamerica International Equity Active ETF,etf
 TAJX,Corgi India 2x Daily ETF,etf
 TAK,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),stock
 TAL,TAL Education Group American Depositary Shares,stock
@@ -10944,7 +10942,6 @@ TSRS,Truth Social American Red State REITs ETF,etf
 TSSD,Truth Social American Security & Defense ETF,etf
 TSXD,Direxion Daily Semiconductors Top 5 Bear 2X ETF,etf
 TSXU,Direxion Daily Semiconductors Top 5 Bull 2X ETF,etf
-TSYW,Roundhill Treasury Bond WeeklyPay ETF,etf
 TT,Trane Technologies plc,stock
 TTAM,Titan America SA,stock
 TTC,Toro Company (The),stock
@@ -11000,7 +10997,6 @@ UAUG,Innovator U.S. Equity Ultra Buffer ETF,etf
 UAVS,"AgEagle Aerial Systems, Inc.",stock
 UB,Corgi FTSE U.S. Treasury Bond ETF,etf
 UBER,"Uber Technologies, Inc.",stock
-UBEW,Roundhill UBER WeeklyPay ETF,etf
 UBIQ,AAM Ubiquitous ETF,etf
 UBOT,"Direxion Daily Robotics, Artificial Intelligence & Automation Index Bull 2X ETF",etf
 UBR,ProShares Ultra MSCI Brazil Capped,etf
@@ -11060,7 +11056,6 @@ UNFI,"United Natural Foods, Inc.",stock
 UNG,United States Natural Gas Fund LP,etf
 UNH,UnitedHealth Group Incorporated Common Stock (DE),stock
 UNHU,Direxion Daily UNH Bull 2X ETF,etf
-UNHW,Roundhill UNH WeeklyPay ETF,etf
 UNL,United States 12 Month Natural Gas Fund,etf
 UNM,Unum Group,stock
 UNOV,Innovator U.S. Equity Ultra Buffer ETF,etf
@@ -11143,7 +11138,6 @@ UVXY,ProShares Ultra VIX Short Term Futures ETF,etf
 UWM,ProShares Ultra Russell2000,etf
 UWMC,UWM Holdings Corporation,stock
 UWTU,"Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",etf
-UX,Roundhill Uranium ETF,etf
 UXAP,FT Vest U.S. Equity Uncapped Accelerator ETF,etf
 UXI,ProShares Ultra Industrials,etf
 UXJA,FT Vest U.S. Equity Uncapped Accelerator ETF,etf
@@ -11340,6 +11334,7 @@ VZ,Verizon Communications Inc.,stock
 VZLA,Vizsla Silver Corp.,stock
 W,Wayfair Inc.,stock
 WAB,Westinghouse Air Brake Technologies Corporation,stock
+WAGI,WisdomTree AI Infrastructure Fund,etf
 WAGN,Pabrai Wagons ETF,etf
 WAL,Western Alliance Bancorporation Common Stock (DE),stock
 WANT,Direxion Daily Consumer Discretionary Bull 3X ETF,etf
@@ -11382,7 +11377,6 @@ WEBL,Direxion Daily Dow Jones Internet Bull 3X ETF,etf
 WEBS,Direxion Daily Dow Jones Internet Bear 3X ETF,etf
 WEBX,Corgi Chinese Internet 2x Daily ETF,etf
 WEC,"WEC Energy Group, Inc.",stock
-WEED,Roundhill Cannabis ETF,etf
 WEEK,Roundhill Weekly T-Bill ETF,etf
 WEEL,Peerless Option Income Wheel ETF,etf
 WELD,Tema U.S. Manufacturing & Reshoring ETF,etf
@@ -11486,11 +11480,11 @@ XBIX,Corgi U.S. Biotech 2x Daily ETF,etf
 XBJA,Innovator U.S. Equity Accelerated 9 Buffer ETF,etf
 XBJL,Innovator U.S. Equity Accelerated 9 Buffer ETF,etf
 XBOC,Innovator U.S. Equity Accelerated 9 Buffer ETF,etf
-XBOX,Roundhill Ultra Short Duration No Dividend Target ETF,etf
 XC,WisdomTree True Emerging Markets Fund,etf
 XCCC,BondBloxx CCC-Rated USD High Yield Corporate Bond ETF,etf
 XCEM,Columbia EM Core ex-China ETF,etf
 XCHG,AB US Equity ETF,etf
+XCLO,PGIM Investment Grade CLO ETF,etf
 XCOM,Corgi All Commodities 2x Daily ETF,etf
 XCOR,FundX ETF,etf
 XDAT,Franklin Exponential Data ETF,etf
