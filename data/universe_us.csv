@@ -452,7 +452,6 @@ AXON,"Axon Enterprise, Inc.",stock
 AXSM,"Axsome Therapeutics, Inc.",stock
 AXTI,AXT Inc,stock
 AYA,Aya Gold & Silver Inc.,stock
-AYTU,"Aytu BioPharma, Inc.",stock
 AZ,A2Z Cust2Mate Solutions Corp.,stock
 AZI,Autozi Internet Technology (Global) Ltd.,stock
 AZIO,"Azio AI Holdings, Inc.",stock
@@ -525,6 +524,7 @@ BEEZ,Honeytree U.S. Equity ETF,etf
 BEG,Leverage Shares 2x Long BE Daily ETF,etf
 BELFA,Bel Fuse Inc.,stock
 BELFB,Bel Fuse Inc.,stock
+BELW,Airo Bellwether ETF,etf
 BENF,Beneficient,stock
 BESO,GSR Crypto Core3 ETF,etf
 BETR,Better Home & Finance Holding Company,stock
@@ -1532,6 +1532,7 @@ FFAI,Faraday Future Intelligent Electric Inc.,stock
 FFBC,First Financial Bancorp.,stock
 FFIN,"First Financial Bankshares, Inc.",stock
 FFIV,"F5, Inc.",stock
+FFM,Fairmount Biotech Opportunities Corp.,stock
 FFR,FF EAI Robotics Ecosystem Inc.,stock
 FFTT,Masonglory Limited,stock
 FFUT,Fidelity Managed Futures ETF,etf
@@ -2216,7 +2217,6 @@ IQQI,IncomeQ Nasdaq-100 Premium Income ETF,etf
 IQQQ,ProShares Nasdaq-100 High Income ETF,etf
 IQST,iQSTEL Inc.,stock
 IRD,"Opus Genetics, Inc.",stock
-IRDM,Iridium Communications Inc,stock
 IREG,Leverage Shares 2X Long IREN Daily ETF,etf
 IREN,IREN Limited,stock
 IRHO,Iron Horse Acquisitions II Corp.,stock
@@ -3659,6 +3659,7 @@ RVMD,"Revolution Medicines, Inc.",stock
 RVNL,GraniteShares 2x Long RIVN Daily ETF,etf
 RVSB,Riverview Bancorp Inc,stock
 RVSN,Rail Vision Ltd.,stock
+RW,Rainwater Equity ETF,etf
 RWAY,Runway Growth Finance Corp.,stock
 RWIN,Rayliant NxtGen Multifactor International Equity ETF,etf
 RXRX,"Recursion Pharmaceuticals, Inc.",stock
@@ -4171,7 +4172,6 @@ TREE,"LendingTree, Inc.",stock
 TREO,Tactical Resources Corp.,stock
 TRGS,TRG Latin America Acquisitions Corp.,stock
 TRI,Thomson Reuters Corp,stock
-TRIB,Trinity Biotech plc,stock
 TRIP,"TripAdvisor, Inc.",stock
 TRLN,"Treeline Biosciences, Inc.",stock
 TRMB,Trimble Inc.,stock
@@ -5320,8 +5320,6 @@ BCX,BlackRock Resources,stock
 BD,Russell Investments Core Plus Bond ETF,etf
 BDBT,Bluemonte Core Bond ETF,etf
 BDC,Belden Inc,stock
-BDCX,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",etf
-BDCZ,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",stock
 BDEC,Innovator U.S. Equity Buffer ETF,etf
 BDIV,AAM Brentview Dividend Growth ETF,etf
 BDJ,Blackrock Enhanced Equity Dividend Trust,stock
@@ -5552,7 +5550,7 @@ BRN,"Barnwell Industries, Inc.",stock
 BRO,"Brown & Brown, Inc.",stock
 BROL,Baron Risk Optimized Large Cap ETF,etf
 BROS,Dutch Bros Inc.,stock
-BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025.",stock
+BRSL,Brightstar Lottery PLC,stock
 BRSM,MFS Blended Research Small-Mid Cap ETF,etf
 BRSP,"BrightSpire Capital, Inc.",stock
 BRSV,EA Bridgeway Select Small-Cap Value ETF,etf
@@ -5755,7 +5753,6 @@ CE,Celanese Corporation,stock
 CECO,CECO Environmental Corp.,stock
 CEE,"The Central and Eastern Europe Fund, Inc. (The)",stock
 CEF,Sprott Physical Gold and Silver Trust Units,etf
-CEFD,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN,etf
 CEFS,Saba Opportunistically Hedged Closed-End Funds ETF,etf
 CEFZ,RiverNorth Active Income ETF,etf
 CEGX,Tradr 2X Long CEG Daily ETF,etf
@@ -7823,7 +7820,6 @@ IEV,iShares Europe ETF,etf
 IEX,IDEX Corporation,stock
 IEZ,iShares U.S. Oil Equipment & Services ETF,etf
 IFEB,Innovator International Developed Power Buffer ETF  February,etf
-IFED,ETRACS IFED Invest with the Fed TR Index ETN,etf
 IFF,"International Flavors & Fragrances, Inc.",stock
 IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,etf
 IFLR,Innovator International Developed Managed Floor ETF,etf
@@ -8748,7 +8744,6 @@ MLPA,Global X MLP ETF,etf
 MLPB,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",stock
 MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,etf
 MLPI,NEOS MLP & Energy Infrastructure High Income ETF,etf
-MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,etf
 MLPX,Global X MLP & Energy Infrastructure ETF,etf
 MLR,"Miller Industries, Inc.",stock
 MLRG,iShares MSCI USA ETF,etf
@@ -8922,7 +8917,6 @@ MVFD,Monarch Volume Factor Dividend Tree Index ETF,etf
 MVFG,Monarch Volume Factor Global Unconstrained Index ETF,etf
 MVPA,Miller Value Partners Appreciation ETF,etf
 MVPL,Miller Value Partners Leverage ETF,etf
-MVRL,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,etf
 MVV,ProShares Ultra MidCap400,etf
 MWA,MUELLER WATER PRODUCTS,stock
 MWG,Multi Ways Holdings Limited,stock
@@ -10041,7 +10035,6 @@ RVNU,Xtrackers Municipal Infrastructure Revenue Bond Active ETF,etf
 RVP,"Retractable Technologies, Inc.",stock
 RVT,"Royce Small-Cap Trust, Inc.",stock
 RVTY,"Revvity, Inc.",stock
-RW,Rainwater Equity ETF,etf
 RWEM,Rayliant Wilshire NxtGen Emerging Markets Equity ETF,etf
 RWJ,Invesco S&P SmallCap 600 Revenue ETF,etf
 RWK,Invesco S&P MidCap 400 Revenue ETF,etf
@@ -11006,7 +10999,6 @@ UBT,ProShares Ultra 20 Year Treasury,etf
 UCB,"United Community Banks, Inc.",stock
 UCBG,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,etf
 UCC,ProShares Ultra Consumer Discretionary,etf
-UCIB,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",stock
 UCO,ProShares Ultra Bloomberg Crude Oil,etf
 UCON,First Trust Smith Unconstrained Bond ETF,etf
 UCOP,ProShares Ultra Copper K-1 Free ETF,etf
