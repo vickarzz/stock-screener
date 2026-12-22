@@ -18,6 +18,7 @@ AAPL,Apple Inc.,stock
 AAPU,Direxion Daily AAPL Bull 2X ETF,etf
 AARD,"Aardvark Therapeutics, Inc.",stock
 AASE,Agassi Sports Entertainment Corp.,stock
+AATD,"Serapha Bio, Inc.",stock
 AAUB,Alpha Architect US Equity 4 ETF,etf
 AAUD,Alpha Architect US Equity 5 ETF,etf
 AAUS,Alpha Architect US Equity ETF,etf
@@ -265,11 +266,13 @@ AMZZ,GraniteShares 2x Long AMZN Daily ETF,etf
 ANAB,"AnaptysBio, Inc.",stock
 ANDE,"The Andersons, Inc.",stock
 ANEL,Defiance Daily Target 2x Long ANET ETF,etf
+ANGG,SEI Ang Research Enhanced U.S. Large Cap Growth ETF,etf
 ANGH,Anghami Inc.,stock
 ANGI,Angi Inc.,stock
 ANGL,VanEck Fallen Angel High Yield Bond ETF,etf
 ANGO,"AngioDynamics, Inc.",stock
 ANGU,SEI Ang Research Enhanced U.S. Large Cap ETF,etf
+ANGV,SEI Ang Research Enhanced U.S. Large Cap Value ETF,etf
 ANIK,Anika Therapeutics Inc.,stock
 ANIP,"ANI Pharmaceuticals, Inc.",stock
 ANIX,"Anixa Biosciences, Inc.",stock
@@ -625,7 +628,6 @@ BOEG,Leverage Shares 2X Long BA Daily ETF,etf
 BOEU,Direxion Daily BA Bull 2X ETF,etf
 BOF,BranchOut Food Inc.,stock
 BOKF,BOK Financial Corporation,stock
-BOLD,"Boundless Bio, Inc.",stock
 BOLT,"Bolt Biotherapeutics, Inc.",stock
 BON,Bon Natural Life Limited,stock
 BOOM,DMC Global Inc.,stock
@@ -1041,7 +1043,6 @@ CRE,Cre8 Enterprise Limited,stock
 CRESY,Cresud S.A.C.I.F. y A.,stock
 CREX,"Creative Realities, Inc.",stock
 CRGO,Freightos Limited,stock
-CRIS,"Curis, Inc.",stock
 CRMD,CorMedix Inc.,stock
 CRMG,Leverage Shares 2X Long CRM Daily ETF,etf
 CRML,Critical Metals Corp.,stock
@@ -1357,6 +1358,7 @@ EMXF,iShares ESG Advanced MSCI EM ETF,etf
 ENDW,Cambria Endowment Style ETF,etf
 ENGN,enGene Therapeutics Inc.,stock
 ENGS,Energys Group Limited,stock
+ENGY,"Expion Energy, Inc.",stock
 ENHE,iShares Enhanced Emerging Markets Active ETF,etf
 ENHI,iShares Enhanced International Active ETF,etf
 ENHU,iShares Enhanced Large Cap Core Active ETF,etf
@@ -1779,7 +1781,6 @@ GKAT,Scharf Global Opportunity ETF,etf
 GLAD,Gladstone Capital Corporation,stock
 GLBE,Global-E Online Ltd.,stock
 GLBS,Globus Maritime Limited,stock
-GLCR,GlacierShares Nasdaq Iceland ETF,etf
 GLDB,IDX Alternative FIAT ETF,etf
 GLDI,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033",etf
 GLE,Global Engine Group Holding Limited,stock
@@ -2409,7 +2410,6 @@ LASE,LASE Corp.,stock
 LASR,"nLIGHT, Inc.",stock
 LATA,Galata Acquisition Corp. II,stock
 LAUR,"Laureate Education, Inc.",stock
-LAWR,"Robot Consulting Co., Ltd.",stock
 LBGJ,Li Bang International Corporation Inc.,stock
 LBRX,LB Pharmaceuticals Inc,stock
 LBTYA,Liberty Global Ltd.,stock
@@ -2519,7 +2519,6 @@ LPTH,"LightPath Technologies, Inc.",stock
 LQDA,Liquidia Corporation,stock
 LQDT,"Liquidity Services, Inc.",stock
 LRCX,Lam Research Corporation,stock
-LRE,"Lead Real Estate Co., Ltd",stock
 LRGE,ClearBridge Large Cap Growth Select ETF,etf
 LRMR,"Larimar Therapeutics, Inc.",stock
 LRND,NYLIM U.S. Large Cap R&D Leaders ETF,etf
@@ -2670,7 +2669,6 @@ MKDW,MKDWELL Tech Inc.,stock
 MKLY,McKinley Acquisition Corporation,stock
 MKSI,MKS Inc.,stock
 MKTW,"MarketWise, Inc.",stock
-MKTX,"MarketAxess Holdings, Inc.",stock
 MKZR,"MacKenzie Realty Capital, Inc.",stock
 MLAA,Mountain Lake Acquisition Corp. II,stock
 MLAB,"Mesa Laboratories, Inc.",stock
@@ -2891,7 +2889,7 @@ NIKL,Sprott Nickel Miners ETF,etf
 NIOG,Leverage Shares 2X Long NIO Daily ETF,etf
 NIPG,NIP Group Inc.,stock
 NIU,Niu Technologies,stock
-NIVF,NewGenIvf Group Limited,stock
+NIVF,NewGen Global Limited,stock
 NIXT,Research Affiliates Deletions ETF,etf
 NIXX,"Nixxy, Inc.",stock
 NKLR,Terra Innovatum Global N.V.,stock
@@ -3741,7 +3739,6 @@ SENEA,Seneca Foods Corp.,stock
 SENEB,Seneca Foods Corp.,stock
 SENS,"Senseonics Holdings, Inc.",stock
 SEPN,"Septerna, Inc.",stock
-SEPQ,STF Tactical Growth & Income ETF,etf
 SERA,"Sera Prognostics, Inc.",stock
 SERV,Serve Robotics Inc.,stock
 SETM,Sprott Critical Materials ETF,etf
@@ -4238,7 +4235,6 @@ TTGT,"TechTarget, Inc.",stock
 TTMI,"TTM Technologies, Inc.",stock
 TTRX,Turn Therapeutics Inc.,stock
 TTWO,"Take-Two Interactive Software, Inc.",stock
-TUG,STF Tactical Growth ETF,etf
 TULP,"Bloomia Holdings, Inc.",stock
 TUR,iShares MSCI Turkey ETF,etf
 TURB,"Turbo Energy, S.A.",stock
@@ -4631,7 +4627,6 @@ XOVR,ERShares Private-Public Crossover ETF,etf
 XP,XP Inc.,stock
 XPEG,Leverage Shares 2X Long XPEV Daily ETF,etf
 XPEL,"XPEL, Inc.",stock
-XPON,"Expion Energy, Inc.",stock
 XPU,KICK CPU Index ETF,etf
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,etf
 XRAY,DENTSPLY SIRONA Inc.,stock
@@ -5809,7 +5804,6 @@ CHE,Chemed Corp,stock
 CHGG,"Chegg, Inc.",stock
 CHH,"Choice Hotels International, Inc.",stock
 CHIQ,Global X MSCI China Consumer Discretionary ETF,etf
-CHMI,Cherry Hill Mortgage Investment Corporation,stock
 CHNL,Chainlink ETF,etf
 CHNU,2x Chainlink ETF,etf
 CHOW,ChowChow Cloud International Holdings Limited,stock
@@ -6321,7 +6315,7 @@ DIVO,Amplify CWP Enhanced Dividend Income ETF,etf
 DIVP,Cullen Enhanced Equity Income ETF,etf
 DIVS,Guinness Atkinson Dividend Builder ETF,etf
 DIVY,Sound Equity Dividend Income ETF,etf
-DIVZ,Polen Dividend Income ETF,etf
+DIVZ,Pathfinder Quality Dividend ETF,etf
 DJAN,FT Vest U.S. Equity Deep Buffer ETF,etf
 DJD,Invesco Dow Jones Industrial Average Dividend ETF,etf
 DJIA,Global X Dow 30 Covered Call ETF,etf
@@ -6378,6 +6372,7 @@ DPG,Duff & Phelps Utility and Infrastructure Fund Inc.,stock
 DPRE,Virtus Duff & Phelps Real Estate Income ETF,etf
 DPST,Direxion Daily Regional Banks Bull 3X ETF,etf
 DQ,"DAQO New Energy Corp. American Depositary Shares, each representing five",stock
+DQDE,FT Vest Nasdaq-100 Dual Directional Buffer ETF,etf
 DQJN,FT Vest Nasdaq-100 Dual Directional Buffer ETF,etf
 DQSE,FT Vest Nasdaq-100 Dual Directional Buffer ETF,etf
 DRAI,Draco Evolution AI ETF,etf
@@ -7524,7 +7519,6 @@ HAWX,iShares Currency Hedged MSCI ACWI ex U.S. ETF,etf
 HAYW,"Hayward Holdings, Inc.",stock
 HBB,Hamilton Beach Brands Holding Company,stock
 HBIL,Harbor Short Term Treasury ETF,etf
-HBIT,Hedgeye Hedged Bitcoin ETF,etf
 HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),stock
 HBMX,Tuttle Capital Concentrated Memory Stack ETF,etf
 HBRD,Invesco U.S. Hybrid Bond ETF,etf
@@ -7807,7 +7801,7 @@ IDU,iShares U.S. Utilities ETF,etf
 IDUB,Aptus International Enhanced Yield ETF,etf
 IDV,iShares International Select Dividend ETF,etf
 IDVO,Amplify CWP International Enhanced Dividend Income ETF,etf
-IDVZ,Polen International Dividend Income Fund,etf
+IDVZ,Pathfinder International Quality Dividend ETF,etf
 IDX,VanEck Indonesia Index ETF,etf
 IDYN,iShares International Equity Factor Rotation Active ETF,etf
 IE,Ivanhoe Electric Inc.,stock
@@ -9123,6 +9117,7 @@ NTSE,WisdomTree Emerging Markets Efficient Core Fund,etf
 NTSI,WisdomTree International Efficient Core Fund,etf
 NTST,NetSTREIT Corp.,stock
 NTSX,WisdomTree U.S. Efficient Core Fund,etf
+NTZ,Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares),stock
 NU,Nu Holdings Ltd.,stock
 NUAG,Nuveen Enhanced Yield U.S. Aggregate Bond ETF,etf
 NUBD,Nuveen ESG U.S. Aggregate Bond ETF,etf
@@ -9410,7 +9405,6 @@ PCEF,Invesco CEF Income Composite ETF,etf
 PCF,High Income Securities Fund,stock
 PCFI,Polen Floating Rate Income ETF,etf
 PCG,Pacific Gas & Electric Co.,stock
-PCHI,Polen High Income ETF,etf
 PCI,PGIM Corporate Bond 5-10 Year ETF,etf
 PCL,PGIM Corporate Bond 10+ Year ETF,etf
 PCLC,Polen 5Perspectives Large Growth ETF,etf
@@ -10196,6 +10190,7 @@ SEPC,Corgi U.S. Equities 10% Structured Buffer ETF,etf
 SEPI,Shelton Equity Premium Income ETF,etf
 SEPM,FT Vest U.S. Equity Max Buffer ETF,etf
 SEPP,PGIM S&P 500 Buffer 12 ETF,etf
+SEPQ,Shelton Tactical Growth & Income ETF,etf
 SEPT,AllianzIM U.S. Large Cap Buffer10 Sep ETF,etf
 SEPU,AllianzIM U.S. Equity Buffer15 Uncapped Sep ETF,etf
 SEPW,AllianzIM U.S. Large Cap Buffer20 Sep ETF,etf
@@ -10524,7 +10519,7 @@ SRL,Scully Royalty Ltd.,stock
 SRLN,State Street Blackstone Senior Loan ETF,etf
 SRS,ProShares UltraShort Real Estate,etf
 SRTY,ProShares UltraPro Short Russell2000,etf
-SRV,NXG Cushing Midstream Energy Fund,stock
+SRV,NXG Cushing Energy Infrastructure Fund,stock
 SRVR,Pacer Data & Infrastructure Real Estate ETF,etf
 SRXH,SRX Global Inc.,stock
 SSB,SouthState Bank Corporation,stock
@@ -10821,7 +10816,9 @@ TMLP,Tortoise MLP ETF,etf
 TMO,Thermo Fisher Scientific Inc,stock
 TMP,Tompkins Financial Corporation,stock
 TMQ,Trilogy Metals Inc.,stock
+TMSD,Thornburg Short Municipal Income ETF,etf
 TMSL,T. Rowe Price Small-Mid Cap ETF,etf
+TMUN,Thornburg Municipal Income ETF,etf
 TMV,Direxion Daily 20-Year Treasury Bear 3X,etf
 TMVE,Thrivent Mid Cap Value ETF,etf
 TNA,Direxion Small Cap Bull 3X ETF,etf
