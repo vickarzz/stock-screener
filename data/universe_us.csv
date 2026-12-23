@@ -1077,7 +1077,6 @@ CSHR,CoinShares PLC,stock
 CSIQ,Canadian Solar Inc.,stock
 CSPI,CSP Inc.,stock
 CSQ,Calamos Strategic Total Return Fund,stock
-CSTE,Caesarstone Ltd.,stock
 CSTL,"Castle Biosciences, Inc.",stock
 CSWC,Capital Southwest Corporation,stock
 CSX,CSX Corporation,stock
@@ -1314,6 +1313,7 @@ EFTY,"Etoiles Capital Group Co., Ltd.",stock
 EGAN,eGain Corporation,stock
 EGBN,"Eagle Bancorp, Inc.",stock
 EGGQ,NestYield Visionary ETF,etf
+EGGZ,NestYield Active Treasury Income ETF,etf
 EGHA,EGH Acquisition Corp.,stock
 EGHT,8x8 Inc,stock
 EH,EHang Holdings Limited,stock
@@ -3789,7 +3789,7 @@ SIFY,Sify Technologies Limited,stock
 SIGA,SIGA Technologies Inc.,stock
 SIGI,"Selective Insurance Group, Inc.",stock
 SILC,Silicom Ltd,stock
-SILO,"Silo Pharma, Inc.",stock
+SILO,"Silo Innovations, Inc.",stock
 SIMA,SIM Acquisition Corp. I,stock
 SIMO,Silicon Motion Technology Corporation,stock
 SINT,"SiNtx Technologies, Inc.",stock
@@ -5844,7 +5844,6 @@ CLDI,"Calidi Biotherapeutics, Inc.",stock
 CLDT,Chatham Lodging Trust (REIT),stock
 CLF,Cleveland-Cliffs Inc.,stock
 CLH,"Clean Harbors, Inc.",stock
-CLIM,Climate Global,etf
 CLIP,Global X 1-3 Month T-Bill ETF,etf
 CLM,"Cornerstone Strategic Investment Fund, Inc.",stock
 CLNK,Common Shares of Beneficial Interest of Bitwise Chainlink ETF,etf
@@ -9566,6 +9565,7 @@ PNW,Pinnacle West Capital Corporation,stock
 POAS,Phaos Technology Holdings (Cayman) Limited,stock
 POCT,Innovator U.S. Equity Power Buffer ETF,etf
 POEL,Defiance Daily Target 2X Long POET ETF,etf
+POLS,Quantify Quiver Political Capital ETF,etf
 POMG,PRIMECAP Odyssey Discovery ETF,etf
 POR,Portland General Electric Co,stock
 PORT,Southport Acquisition Corp. II,stock
@@ -10492,12 +10492,14 @@ SPXV,ProShares S&P 500 Ex-Health Care ETF,etf
 SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,stock
 SPY,State Street SPDR S&P 500 ETF Trust,etf
 SPYA,Twin Oak Endure ETF,etf
+SPYB,State Street S&P 500 Laddered 10% Buffer ETF,etf
 SPYC,Simplify US Equity PLUS Convexity ETF,etf
 SPYD,State Street SPDR Portfolio S&P 500 High Dividend ETF,etf
 SPYG,State Street SPDR Portfolio S&P 500 Growth ETF,etf
 SPYH,NEOS S&P 500 Hedged Equity Income ETF,etf
 SPYI,NEOS S&P 500 High Income ETF,etf
 SPYM,State Street SPDR Portfolio S&P 500 ETF,etf
+SPYP,State Street US Equity Premium Yield ETF,etf
 SPYT,Defiance S&P 500 Target Income ETF,etf
 SPYU,"MAX S&P 500 4X Leveraged ETNs due October 30, 2043",etf
 SPYV,State Street SPDR Portfolio S&P 500 Value ETF,etf
@@ -10812,10 +10814,12 @@ TMFS,Motley Fool Small-Cap Growth ETF,etf
 TMFX,Motley Fool Next Index ETF,etf
 TMGN,TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF,etf
 TMH,Toyota Motor Corporation ADRhedged,etf
+TMKR,TIME Korea Active ETF,etf
 TMLP,Tortoise MLP ETF,etf
 TMO,Thermo Fisher Scientific Inc,stock
 TMP,Tompkins Financial Corporation,stock
 TMQ,Trilogy Metals Inc.,stock
+TMQQ,TIME Nasdaq Active ETF,etf
 TMSD,Thornburg Short Municipal Income ETF,etf
 TMSL,T. Rowe Price Small-Mid Cap ETF,etf
 TMUN,Thornburg Municipal Income ETF,etf
