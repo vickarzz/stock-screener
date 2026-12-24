@@ -495,7 +495,6 @@ BBUL,GraniteShares 2x Long BB Daily ETF,etf
 BCAL,California BanCorp,stock
 BCAX,Bicara Therapeutics Inc.,stock
 BCBP,"BCB Bancorp, Inc. (NJ)",stock
-BCCQ,Bleichroeder Acquisition Corp. III,stock
 BCDA,"BioCardia, Inc.",stock
 BCFN,Baron Financials ETF,etf
 BCG,"Binah Capital Group, Inc.",stock
@@ -640,7 +639,6 @@ BOXL,Boxlight Corporation,stock
 BPAC,Blueport Acquisition Ltd,stock
 BPOP,"Popular, Inc.",stock
 BPRN,"Princeton Bancorp, Inc.",stock
-BRAG,Bragg Gaming Group Inc.,stock
 BRAI,Braiin Limited,stock
 BRBI,BRBI BR Partners S.A.,stock
 BRCB,"Black Rock Coffee Bar, Inc.",stock
@@ -2210,6 +2208,7 @@ IPVV,"InterPrivate Investment Partners V, Inc.",stock
 IPW,iPower Inc.,stock
 IPWR,Ideal Power Inc.,stock
 IPX,IperionX Limited,stock
+IPXX,Inflection Point Mach X Bleichroeder Corp,stock
 IQ,"iQIYI, Inc.",stock
 IQGR,Astoria International Quality Growth Kings ETF,etf
 IQMX,IQM Quantum Computers Oyj,stock
@@ -3005,6 +3004,7 @@ NYXH,Nyxoah SA,stock
 NZAC,State Street SPDR MSCI ACWI Climate Paris Aligned ETF,etf
 OABI,"OmniAb, Inc.",stock
 OACC,Oaktree Acquisition Corp. III Life Sciences,stock
+OAKH,Oak Hill Bio Inc.,stock
 OBA,Oxley Bridge Acquisition Limited,stock
 OBAI,"Our Bond, Inc.",stock
 OBIL,US Treasury 12 Month Bill ETF,etf
@@ -3433,6 +3433,8 @@ QMID,WisdomTree U.S. MidCap Quality Growth Fund,etf
 QMLS,"QumulusAI, Inc.",stock
 QMOM,Alpha Architect U.S. Quantitative Momentum ETF,etf
 QNBC,QNB Corp.,stock
+QNDB,State Street Nasdaq 100 Laddered 10% Buffer ETF,etf
+QNDP,State Street Nasdaq Equity Premium Yield ETF,etf
 QNDX,State Street SPDR Portfolio Nasdaq 100 ETF,etf
 QNME,"Quanome Technologies, Inc.",stock
 QNRX,"Quoin Pharmaceuticals, Ltd.",stock
@@ -3496,7 +3498,6 @@ QXQ,SGI Enhanced Nasdaq-100 ETF,etf
 QYLD,Global X NASDAQ 100 Covered Call ETF,etf
 QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,etf
 RAA,SMI 3Fourteen REAL Asset Allocation ETF,etf
-RACC,Research Alliance Corporation III,stock
 RACD,Research Alliance Corporation IV,stock
 RACV,Research Alliance Corporation V,stock
 RADD,AB US Research Advanced ETF,etf
@@ -4889,7 +4890,7 @@ AIHY,Defiance AI Hyperscale Leaders ETF,etf
 AII,"American Integrity Insurance Group, Inc.",stock
 AIIA,AI Infrastructure Acquisition Corp.,stock
 AIM,AIM ImmunoTech Inc.,stock
-AIN,Albany International Corporation,stock
+AIN,"Albany Innovative Materials, Inc.",stock
 AINP,Allspring Income Plus ETF,etf
 AINT,FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF,etf
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund,stock
@@ -4955,13 +4956,11 @@ AMH,American Homes 4 Rent,stock
 AMHI,American Beacon Aberdeen Municipal High Income ETF,etf
 AMIB,Direxion AMZN Defined Income Boost ETF,etf
 AMJB,Alerian MLP Index ETN,etf
-AMKL,Defiance Daily Target 2X Long AMKR ETF,etf
 AMKX,Corgi AMKR 2x Daily ETF,etf
 AMLP,Alerian MLP ETF,etf
 AMMO,VistaShares Defense Supercycle ETF,etf
 AMN,AMN Healthcare Services Inc,stock
 AMP,"Ameriprise Financial, Inc.",stock
-AMPU,Defiance Daily Target 2X Long AMPX ETF,etf
 AMPX,"Amprius Technologies, Inc.",stock
 AMPY,Amplify Energy Corp.,stock
 AMR,"Alpha Metallurgical Resources, Inc.",stock
@@ -5110,7 +5109,6 @@ ASSX,T-REX 2X Long ASST Daily Target ETF,etf
 ASTG,Leverage Shares 2X Long ASTS Daily ETF,etf
 ASTT,Corgi ASTS 2x Daily ETF,etf
 ASTX,Tradr 2X Long ASTS Daily ETF,etf
-ASTY,Defiance Daily Target 2X Long ASTS ETF,etf
 ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two",stock
 AT,Defiance Robotics Actuators ETF,etf
 ATCL,REX Autocallable Income ETF,etf
@@ -5332,7 +5330,7 @@ BEMB,iShares J.P. Morgan Broad USD Emerging Markets Bond ETF,etf
 BEMD,BNY Mellon Emerging Markets Debt ETF,etf
 BEN,"Franklin Templeton, Inc.",stock
 BENJ,Horizon Landmark ETF,etf
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,stock
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,stock
 BERK,VistaShares Berkshire Select ETF,etf
 BERZ,MicroSectors FANG & Innovation -3x Inverse Leveraged ETN,etf
 BESF,Bastion Energy ETF,etf
@@ -5650,7 +5648,6 @@ BZZ,Corgi Drones & Urban Air Mobility ETF,etf
 C,"Citigroup, Inc.",stock
 CAAA,First Trust AAA CMBS ETF,etf
 CAAP,Corporacion America Airports SA,stock
-CABO,"Cable One, Inc.",stock
 CACI,"CACI International, Inc.",stock
 CAF,Morgan Stanley China A Share Fund Inc.,stock
 CAFX,Congress Intermediate Bond ETF,etf
@@ -8542,7 +8539,6 @@ LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordin
 LVHI,Franklin International Low Volatility High Dividend Index ETF,etf
 LVLN,State Street SPDR S&P Leveraged Loan ETF,etf
 LVS,Las Vegas Sands Corp.,stock
-LVWR,"LiveWire Group, Inc.",stock
 LW,"Lamb Weston Holdings, Inc.",stock
 LWLX,Tradr 2X Long LWLG Daily ETF,etf
 LXU,"LSB Industries, Inc.",stock
@@ -9311,7 +9307,6 @@ OSCV,Opus Small Cap Value ETF,etf
 OSEA,Harbor International Compounders ETF,etf
 OSG,"Octave Specialty Group, Inc.",stock
 OSK,Oshkosh Corporation (Holding Company)Common Stock,stock
-OSSL,Defiance Daily Target 2X Long OSS ETF,etf
 OSTX,OS Therapies Incorporated,stock
 OTAI,Starlink AI Acquisition Corporation,stock
 OTAX,Optimal Tax Managed Equity ETF,etf
@@ -11177,7 +11172,6 @@ VEGI,iShares MSCI Agriculture Producers ETF,etf
 VEGN,US Vegan Climate ETF,etf
 VEGX,International Vegan Climate ETF,etf
 VEL,"Velocity Financial, Inc.",stock
-VELL,Defiance Daily Target 2X Long VELO ETF,etf
 VEM,Virtus Emerging Markets Dividend ETF,etf
 VEMB,Vanguard Emerging Markets Bond Active ETF,etf
 VEMY,Virtus Stone Harbor Emerging Markets High Yield Bond ETF,etf
@@ -11456,7 +11450,6 @@ WWW,"Wolverine World Wide, Inc.",stock
 WX,Corgi All World 2x Daily ETF,etf
 WXET,Teucrium 2x Daily Wheat ETF,etf
 WY,Weyerhaeuser Company,stock
-WYFL,Defiance Daily Target 2X Long WYFI ETF,etf
 WYY,WidePoint Corporation,stock
 XA,Corgi AI Cybersecurity ETF,etf
 XAGG,Eaton Vance Income Opportunities ETF,etf
