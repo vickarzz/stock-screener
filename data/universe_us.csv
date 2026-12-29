@@ -230,6 +230,7 @@ AMAN,Amanat Acquisition Corp,stock
 AMAT,"Applied Materials, Inc.",stock
 AMBA,"Ambarella, Inc.",stock
 AMBR,Amber International Holding Limited,stock
+AMBX,"Ambros Therapeutics, Inc.",stock
 AMCI,AMC Robotics Corporation,stock
 AMCX,AMC Global Media Inc.,stock
 AMD,"Advanced Micro Devices, Inc.",stock
@@ -1319,6 +1320,7 @@ EHGO,Eshallgo International Inc,stock
 EHLD,Euroholdings Ltd.,stock
 EHLS,Even Herd Long Short ETF,etf
 EHTH,"eHealth, Inc.",stock
+EIGQ,"EigenQ Holdings, Inc.",stock
 EIKN,"Eikon Therapeutics, Inc.",stock
 EJH,E-Home Household Service Holdings Limited,stock
 EKG,First Trust Nasdaq Lux Digital Health Solutions ETF,etf
@@ -1476,7 +1478,6 @@ FBIO,"Fortress Biotech, Inc.",stock
 FBIZ,"First Business Financial Services, Inc.",stock
 FBL,GraniteShares 2x Long META Daily ETF,etf
 FBLA,"FB Bancorp, Inc.",stock
-FBLG,"FibroBiologics, Inc.",stock
 FBLL,Football Manager SPAC Inc.,stock
 FBNC,First Bancorp,stock
 FBOT,Fidelity Disruptive Automation ETF,etf
@@ -1975,7 +1976,6 @@ HOOX,Defiance Daily Target 2X Long HOOD ETF,etf
 HOPE,"Hope Bancorp, Inc.",stock
 HOUR,"Hour Loop, Inc.",stock
 HOVR,New Horizon Aircraft Ltd.,stock
-HOWL,"Werewolf Therapeutics, Inc.",stock
 HOYY,GraniteShares YieldBOOST HOOD ETF,etf
 HPAI,Helport AI Limited,stock
 HPK,"HighPeak Energy, Inc.",stock
@@ -1994,10 +1994,10 @@ HSDT,Solana Company,stock
 HSIC,"Henry Schein, Inc.",stock
 HST,"Host Hotels & Resorts, Inc.",stock
 HSTM,"HealthStream, Inc.",stock
-HTCO,High-Trend International Group,stock
 HTCR,"Heartcore Enterprises, Inc.",stock
 HTFL,"Heartflow, Inc.",stock
 HTHT,H World Group Limited,stock
+HTI,High-Trend International Group,stock
 HTLD,"Heartland Express, Inc.",stock
 HTLM,HomesToLife Ltd,stock
 HTO,H2O America,stock
@@ -2759,6 +2759,7 @@ MTRI,"Mentari Therapeutics, Inc.",stock
 MTRX,Matrix Service Company,stock
 MTSI,"MACOM Technology Solutions Holdings, Inc.",stock
 MTVA,MetaVia Inc.,stock
+MTXL,"Eos SENOLYTIX, Inc.",stock
 MU,"Micron Technology, Inc.",stock
 MUD,Direxion Daily MU Bear 1X ETF,etf
 MULL,GraniteShares 2x Long MU Daily ETF,etf
@@ -3383,7 +3384,6 @@ PTRN,Pattern Group Inc.,stock
 PUBM,"PubMatic, Inc.",stock
 PUI,Invesco Dorsey Wright Utilities Momentum ETF,etf
 PUL,GraniteShares 2x Long P Daily ETF,etf
-PULM,"Pulmatrix, Inc.",stock
 PUR,Defiance Daily Target 2X Long PURR ETF,etf
 PURR,Hyperliquid Strategies Inc,stock
 PUSA,Powerus Corporation,stock
@@ -3852,7 +3852,6 @@ SMRI,Bushido Capital US Equity ETF,etf
 SMSI,"Smith Micro Software, Inc.",stock
 SMST,Defiance Daily Target 2x Short MSTR ETF,etf
 SMTC,Semtech Corporation,stock
-SMTI,Sanara MedTech Inc.,stock
 SMTK,"SmartKem, Inc.",stock
 SMX,SMX (Security Matters) Public Limited Company,stock
 SMXT,Solarmax Technology Inc.,stock
@@ -3990,7 +3989,6 @@ SUSB,iShares ESG Aware 1-5 Year USD Corporate Bond ETF,etf
 SUSC,iShares ESG Aware USD Corporate Bond ETF,etf
 SUSL,iShares ESG MSCI USA Leaders ETF,etf
 SVA,"Sinovac Biotech, Ltd.",stock
-SVAQ,Silicon Valley Acquisition Corp.,stock
 SVC,Service Properties Trust,stock
 SVCC,Stellar V Capital Corp.,stock
 SVCO,"Silvaco Group, Inc.",stock
@@ -4311,7 +4309,6 @@ UPB,"Upstream Bio, Inc.",stock
 UPBD,"Upbound Group, Inc.",stock
 UPC,Universe Pharmaceuticals Inc,stock
 UPGR,Xtrackers US Green Infrastructure Select Equity ETF,etf
-UPLD,"Upland Software, Inc.",stock
 UPST,"Upstart Holdings, Inc.",stock
 UPWK,Upwork Inc.,stock
 UPXI,"Upexi, Inc.",stock
@@ -4455,7 +4452,6 @@ VRDN,"Viridian Therapeutics, Inc.",stock
 VREX,Varex Imaging Corporation,stock
 VRIG,Invesco Variable Rate Investment Grade ETF,etf
 VRM,"Vroom, Inc.",stock
-VRNS,"Varonis Systems, Inc.",stock
 VRRM,Verra Mobility Corporation,stock
 VRSA,Versa Bancorp,stock
 VRSK,"Verisk Analytics, Inc.",stock
@@ -4632,7 +4628,7 @@ XPU,KICK CPU Index ETF,etf
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,etf
 XRAY,DENTSPLY SIRONA Inc.,stock
 XRPC,Canary XRP ETF,etf
-XRPI,Volatility Shares Trust XRP ETF,etf
+XRPI,XRP ETF,etf
 XRPN,Evernorth Holdings Inc.,stock
 XRPT,Volatility Shares Trust XRP 2X ETF,etf
 XRTX,XORTX Therapeutics Inc.,stock
@@ -5186,7 +5182,7 @@ AWAY,Amplify Travel Tech ETF,etf
 AWF,Alliancebernstein Global High Income Fund,stock
 AWI,Armstrong World Industries Inc,stock
 AWK,"American Water Works Company, Inc.",stock
-AWP,abrdn Global Premier Properties Fund,stock
+AWP,Aberdeen World Property Fund,stock
 AWR,American States Water Company,stock
 AWX,Avalon Holdings Corporation,stock
 AX,"Axos Financial, Inc.",stock
@@ -5687,6 +5683,7 @@ CAVA,"CAVA Group, Inc.",stock
 CAYN,Calamos Least-Of Autocallable Income ETF,etf
 CB,Chubb Limited,stock
 CBAN,"Colony Bankcorp, Inc.",stock
+CBIF,Manning & Napier Callodine BDC Income ETF,etf
 CBIL,Corgi 3-12 Month T-Bill ETF,etf
 CBL,"CBL & Associates Properties, Inc.",stock
 CBLS,Clough Hedged Equity ETF,etf
@@ -5939,7 +5936,6 @@ COWZ,Pacer US Cash Cows 100 ETF,etf
 COZX,Tradr 2X Long CORZ Daily ETF,etf
 CP,Canadian Pacific Kansas City Limited,stock
 CPA,"Copa Holdings, S.A.",stock
-CPAC,Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five,stock
 CPAI,Counterpoint Quantitative Equity ETF,etf
 CPAY,"Corpay, Inc.",stock
 CPER,United States Copper Index Fund ETV,etf
@@ -6202,7 +6198,6 @@ DECW,AllianzIM U.S. Large Cap Buffer20 Dec ETF,etf
 DECZ,TrueShares Structured Outcome (December) ETF,etf
 DEED,First Trust Securitized Plus ETF,etf
 DEEF,Xtrackers FTSE Developed ex US Multifactor ETF,etf
-DEEP,Acquirers Small and Micro Deep Value ETF,etf
 DEFR,Aptus Deferred Income ETF,etf
 DEHP,Dimensional Emerging Markets High Profitability ETF,etf
 DEI,"Douglas Emmett, Inc.",stock
@@ -8246,6 +8241,7 @@ KBE,State Street SPDR S&P Bank ETF,etf
 KBFR,Innovator U.S. Small Cap Managed 10 Buffer ETF,etf
 KBH,KB Home,stock
 KBR,"KBR, Inc.",stock
+KBR-V,"KBR, Inc. Common Stock When-Issued",stock
 KBTY,Guinness Atkinson K-Beauty ETF,etf
 KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,etf
 KCCA,KraneShares California Carbon Allowance Strategy ETF,etf
@@ -10010,7 +10006,6 @@ RSSL,Global X Russell 2000 ETF,etf
 RSST,Return Stacked U.S. Stocks & Managed Futures ETF,etf
 RSSX,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,etf
 RSSY,Return Stacked U.S. Stocks & Futures Yield ETF,etf
-RTAI,Rareview Tax Advantaged Income ETF,etf
 RTO,Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares),stock
 RTOO,VistaShares Robotics Supercycle ETF,etf
 RTRE,Rareview Total Return Bond ETF,etf
@@ -10426,6 +10421,7 @@ SPCU,Defiance Daily Target 2X Long SPCX ETF,etf
 SPD,Simplify US Equity PLUS Downside Convexity ETF,etf
 SPDF,Defender Risk Adaptive 500 ETF,etf
 SPDG,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,etf
+SPDI,SP Funds Equity Income ETF,etf
 SPDN,Direxion Daily S&P 500 Bear 1X ETF,etf
 SPDV,AAM S&P 500 High Dividend Value ETF,etf
 SPDW,State Street SPDR Portfolio Developed World ex-US ETF,etf
@@ -10470,6 +10466,7 @@ SPTM,State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF,etf
 SPTS,State Street SPDR Portfolio Short Term Treasury Index ETF,etf
 SPTU,State Street SPDR Portfolio Ultra Short T-Bill Index ETF,etf
 SPUC,Simplify US Equity Income ETF,etf
+SPUR,SP Funds S&P U.S. Small Cap ETF,etf
 SPUS,SP Funds S&P 500 Sharia Industry Exclusions ETF,etf
 SPUT,Innovator Equity Premium Income,etf
 SPUU,Direxion Daily S&P 500 Bull 2X ETF,etf
@@ -10977,6 +10974,7 @@ TYLD,Cambria Tactical Yield ETF,etf
 TYLG,Global X Information Technology Covered Call & Growth ETF,etf
 TYO,Direxion Daily 10-Yr Treasury Bear 3x Shrs,etf
 TZA,Direxion Small Cap Bear 3X ETF,etf
+TZIC-V,"Trinzic, Inc. Common Stock When-Issued",stock
 U,Unity Software Inc.,stock
 UA,"Under Armour, Inc.",stock
 UAA,"Under Armour, Inc.",stock
