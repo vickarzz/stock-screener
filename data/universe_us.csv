@@ -3821,7 +3821,7 @@ SLDB,Solid Biosciences Inc.,stock
 SLDE,"Slide Insurance Holdings, Inc.",stock
 SLDP,"Solid Power, Inc.",stock
 SLGB,Smart Logistics Global Limited,stock
-SLGL,Sol-Gel Technologies Ltd.,stock
+SLGL,Sol-Gel Therapeutics Ltd.,stock
 SLM,SLM Corporation,stock
 SLMT,Solmate Infrastructure Public Limited Company,stock
 SLN,Silence Therapeutics Plc,stock
@@ -4880,6 +4880,7 @@ AIBE,FINQ CORE U.S. Large Cap AI-Managed Equity ETF,etf
 AIBF,iShares Future AI Beneficiaries ETF,etf
 AIBN,Defiance AI Infrastructure Bond ETF,etf
 AIBU,Direxion Daily AI and Big Data Bull 2X ETF,etf
+AIDI,Vident International Equity Strategy ETF,etf
 AIED,Defiance LLM Catalyst Momentum ETF,etf
 AIEQ,Amplify AI Powered Equity ETF,etf
 AIG,"American International Group, Inc. New",stock
@@ -5053,6 +5054,7 @@ ARKD,ARK DIET Q1 Buffer ETF,etf
 ARKE,ARK DIET Q3 Buffer ETF,etf
 ARKF,ARK Blockchain & Fintech Innovation ETF,etf
 ARKG,ARK Genomic Revolution ETF,etf
+ARKH,ARK Biotech Innovation ETF,etf
 ARKI,ARK DIET Q2 Buffer ETF,etf
 ARKK,ARK Innovation ETF,etf
 ARKQ,ARK Autonomous Technology & Robotics ETF,etf
@@ -5131,6 +5133,8 @@ AUGU,AllianzIM U.S. Equity Buffer15 Uncapped Aug ETF,etf
 AUGW,AllianzIM U.S. Large Cap Buffer20 Aug ETF,etf
 AUGZ,TrueShares Structured Outcome (August) ETF,etf
 AUNA,Auna SA,stock
+AUSB,Vident U.S. Bond Strategy ETF,etf
+AUSE,Vident U.S. Equity Strategy ETF,etf
 AUSF,Global X Adaptive U.S. Factor ETF,etf
 AUSM,Allspring Ultra Short Municipal ETF,etf
 AUST,Austin Gold Corp.,stock
@@ -8421,7 +8425,6 @@ LFDR,LifeX Durable Income ETF,etf
 LFEQ,VanEck Long/Flat Trend ETF,etf
 LFGY,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,etf
 LFT,"Lument Finance Trust, Inc.",stock
-LGCY,Legacy Education Inc.,stock
 LGDX,Intech S&P Large Cap Diversified Alpha ETF,etf
 LGH,HCM Defender 500 Index ETF,etf
 LGI,Lazard Global Total Return and Income Fund,stock
@@ -9098,7 +9101,6 @@ NSP,"Insperity, Inc.",stock
 NSRX,Nasus Pharma Ltd.,stock
 NSTR,"NorthStar Earth & Space Enterprises, Inc.",stock
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting,stock
-NTEN,ALPS N10 Growth Momentum & Profitability ETF,etf
 NTH,"Nth Cycle Holdings, Inc.",stock
 NTIP,"Network-1 Technologies, Inc.",stock
 NTR,Nutrien Ltd.,stock
@@ -11147,7 +11149,6 @@ VAW,Vanguard Materials ETF,etf
 VB,Vanguard Morningstar Small-Cap ETF,etf
 VBF,Invesco Bond Fund,stock
 VBK,Vanguard Morningstar Small-Cap Growth ETF,etf
-VBND,Vident U.S. Bond Strategy ETF,etf
 VBR,Vanguard Morningstar Small-Cap Value ETF,etf
 VCEB,Vanguard ESG U.S. Corporate Bond ETF,etf
 VCHY,Vanguard U.S. High-Yield Corporate Bond Index ETF,etf
@@ -11205,7 +11206,6 @@ VIA,"Via Transportation, Inc.",stock
 VIAG,Leverage Shares 2X Long VIAV Daily ETF,etf
 VICI,VICI Properties Inc.,stock
 VIDA,VIDA Global Inc.,stock
-VIDI,Vident International Equity Strategy ETF,etf
 VIG,Vanguard Div Appreciation ETF,etf
 VII,Viking Acquisition Corp. II,stock
 VIK,Viking Holdings Ltd,stock
@@ -11298,7 +11298,6 @@ VTVX,XFUNDS Value Income ETF,etf
 VUG,Vanguard Morningstar Growth ETF,etf
 VUS,Virtus US Dividend ETF,etf
 VUSB,Vanguard Ultra-Short Bond ETF,etf
-VUSE,Vident U.S. Equity Strategy ETF,etf
 VUSG,Vanguard Wellington U.S. Growth Active ETF,etf
 VUSI,Voya Ultra Short Income ETF,etf
 VUSM,Vanguard U.S. Small-Mid Cap Active ETF,etf
